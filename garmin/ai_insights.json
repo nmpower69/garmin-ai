@@ -1,62 +1,62 @@
 [
   {
-    "title": "Insight 1: Two long rides hit max HR >175 bpm (Z5)",
-    "description": "On 12 Nov and 24 Nov, max HR reached 179 and 182 bpm, above your lactate threshold (175 bpm). These spikes likely came from short climbs or sprints. For joyful riding, keep max efforts brief and optional.",
+    "title": "Insight 1: Nov 24 ride peaked at 182 bpm — above threshold",
+    "description": "Your long ride on Nov 24 hit a max heart rate of 182 bpm, which exceeds your lactate threshold HR of 175 bpm. For a joyful endurance ride, keep peaks under 170 bpm to stay aerobic and recover faster.",
     "badge": "warn",
     "badgeText": "Zone drift"
   },
   {
-    "title": "Insight 2: 12 Nov and 24 Nov rides had ~500m elevation in ~50km",
-    "description": "Those rides packed 506m and 450m of climbing into ~50km, giving ~10m/km climbing density. Your other long rides were flatter (~300m/50km). If legs feel heavy next day, consider flatter routes for recovery.",
+    "title": "Insight 2: Nov 24 climb load 450 m — highest in recent weeks",
+    "description": "The Nov 24 ride accumulated 450 m of elevation over 52 km, notably more than the 265–325 m on other long rides. That extra climbing explains the higher cardiac cost and fatigue the next day.",
     "badge": "ok",
     "badgeText": "Vert load"
   },
   {
-    "title": "Insight 3: Seven rides in 15 days (12–26 Nov) with only one rest day",
-    "description": "You rode every 2 days on average, including a 61km ride on 26 Nov after a 53km ride on 24 Nov. The 25 Nov wellness dip (sleep 5h21m, readiness 66) may reflect cumulative fatigue. Try inserting an extra rest day after big back-to-back rides.",
+    "title": "Insight 3: Three long rides in six days (Nov 24, 26, 29)",
+    "description": "You logged three rides over 50 km within six days. After the Nov 24 effort, readiness dropped to 66 and HRV fell to 61. Consider inserting a very easy spin or rest day after big rides to absorb the training.",
     "badge": "warn",
     "badgeText": "Density"
   },
   {
-    "title": "Insight 4: Cycling VO2max rose from 49 to 51 in three weeks",
-    "description": "Garmin VO2max increased steadily from 49 (early Nov) to 51 (26 Nov), showing fitness gains from consistent riding. Your estimated FTP (213W) aligns with 95% of your best 20-min power (224W on 12 Nov). Keep enjoying the upward trend.",
+    "title": "Insight 4: Steady distance progression — 52 km to 63 km in two weeks",
+    "description": "Your long rides have grown from ~52 km (Nov 14–21) to 63 km (Nov 29) while average pace held around 30–31 km/h. That’s a solid, low-stress volume build — keep the increments under 10% per week.",
     "badge": "ok",
-    "badgeText": "Progress"
+    "badgeText": "Progression"
   },
   {
-    "title": "Insight 5: HR and power zones roughly aligned but LTHR may need verification",
-    "description": "Your HR Z2 (139–159) matches power Z2 (117–160W) well on endurance rides (e.g., 18 Nov: avgHR 135, avgPower 141W). However, max HR 196 and LTHR 175 are from Garmin defaults; a short ramp test could confirm they’re still accurate for you.",
-    "badge": "ok",
-    "badgeText": "Zones ok"
-  },
-  {
-    "title": "Insight 6: Current ride distribution looks ~90% easy (Z1/Z2), ~10% hard (Z4+)",
-    "description": "Most ride time sits in Z1/Z2 (avgHR 133–146), with only brief excursions above 167 bpm. That’s a healthy polarized split for a happiness rider. No need to add structured intervals unless you want them for fun.",
-    "badge": "ok",
-    "badgeText": "Polarized"
-  },
-  {
-    "title": "Insight 7: 25 Nov wellness dip (sleep 5h21m, readiness 66) followed hard 24 Nov ride",
-    "description": "After the 24 Nov ride (2h, avgHR 145, max 182, 20-min power 200W), sleep dropped to 5h21m and readiness fell to 66. By 28 Nov readiness rebounded to 95. Watch for similar patterns: if sleep suffers after a big ride, plan an easier next day.",
+    "title": "Insight 5: HR and power zones broadly aligned but watch Z2 ceiling",
+    "description": "Your Z2 HR (139–159) matches Z2 power (117–160 W) well — most long rides average 143–146 bpm and 150–170 W. However, the Nov 24 ride averaged 174 W for 1 h (low Z3) while HR stayed in Z2, suggesting either FTP is slightly low or cardiac drift. A fresh FTP check would harmonize zones.",
     "badge": "warn",
-    "badgeText": "Recovery dip"
+    "badgeText": "Zone check"
   },
   {
-    "title": "Insight 8: No strength data — consider 1–2 weekly sessions for resilience",
-    "description": "Adding 20-min strength work (squats, lunges, core, plyometrics) can improve pedaling efficiency and reduce injury risk on longer rides. Even bodyweight routines at home help. Start with one session this week and see how legs feel.",
-    "badge": "ok",
-    "badgeText": "Strength"
-  },
-  {
-    "title": "Insight 9: Try a fun 30/30 interval set once a week to nudge VO2max",
-    "description": "On a fresh day, warm up 15min, then 10×30sec hard (Z5, ~240–260W) / 30sec easy spin, cool down. Keep it playful — stop if it feels like a chore. This can boost VO2max without long suffering.",
-    "badge": "ok",
-    "badgeText": "VO2max fun"
-  },
-  {
-    "title": "Insight 10: Estimated FTP 213W (from 12 Nov 20-min 224W) — consider a fresh 20-min test",
-    "description": "Your recent 20-min powers have been 200W (24 Nov) and 179W (26 Nov), suggesting current FTP may be 190–200W. Garmin’s 271W is stale. Do a 20-min all-out effort on a calm day when you feel good, then take 95% for a fresh FTP. Update zones afterward.",
+    "title": "Insight 6: Polarized balance — ~85% easy, but hard spikes need control",
+    "description": "Across the last seven rides, roughly 85% of time was in Z1–Z2 (avg HR 133–146), but max HR frequently touched Z4–Z5 (167–182). To truly polarize, cap hard efforts at 1–2 short intervals per week and keep the rest strictly under 159 bpm.",
     "badge": "warn",
-    "badgeText": "FTP update"
+    "badgeText": "80/20"
+  },
+  {
+    "title": "Insight 7: Readiness dip after Nov 24 — sleep and HRV signal",
+    "description": "Following the hardest ride (Nov 24, 450 m elev, max HR 182), sleep dropped to 5 h 21 min, HRV fell to 61, and readiness hit 66 on Nov 25. Prioritize 7.5+ h sleep and a recovery spin after such days to bounce back quicker.",
+    "badge": "bad",
+    "badgeText": "Recovery"
+  },
+  {
+    "title": "Insight 8: Sprint power strong — 10 s peak 588 W (Nov 24)",
+    "description": "Your 10-second peak power reached 588 W on Nov 24, and 398 W on Nov 29. That’s a good reactive reserve. To maintain it joyfully, add one weekly session of 6–8 s all-out sprints (e.g., town-sign sprints) with full recovery.",
+    "badge": "ok",
+    "badgeText": "Max power"
+  },
+  {
+    "title": "Insight 9: VO₂ max plateau at 50 — add focused VO₂ intervals",
+    "description": "Cycling VO₂ max has hovered 49–51 since early November. To nudge it up, include one weekly workout like 4 × 4 min at 230–240 W (110% FTP) with 4 min easy spinning. Keep it fun — pick a scenic loop.",
+    "badge": "warn",
+    "badgeText": "VO₂ boost"
+  },
+  {
+    "title": "Insight 10: FTP estimate 213 W — recent 20-min bests lower, consider retest",
+    "description": "Your current FTP (213 W) comes from a 20-min effort of 224 W on Nov 12. Recent rides show 20-min peaks of 170–200 W, but those weren’t all-out tests. A 20-min max effort or a ramp test on a fresh day will give a truer number and sharpen zone accuracy.",
+    "badge": "warn",
+    "badgeText": "FTP test"
   }
 ]
