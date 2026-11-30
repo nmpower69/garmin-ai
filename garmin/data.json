@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T19:07:33.613360+05:30",
+  "generated_at": "2026-11-30T21:22:34.650624+05:30",
   "date_range": [
     "2026-07-01",
-    "2026-11-29"
+    "2026-11-30"
   ],
   "profile": {
     "vo2max": {
@@ -5603,9 +5603,9 @@
     },
     "2026-11-29": {
       "date": "2026-11-29",
-      "steps": 1248,
-      "calories": 1992,
-      "distance_km": 63.89,
+      "steps": 3615,
+      "calories": 3238,
+      "distance_km": 65.81,
       "sleep_hours": "6h 26m",
       "sleep_score": "77 (FAIR)",
       "sleep_deep": "1h 21m",
@@ -5615,7 +5615,7 @@
       "hrv": 76,
       "resting_hr": 52,
       "body_battery": 93,
-      "stress": 36,
+      "stress": 39,
       "training_readiness": 91,
       "vo2max_cycling": 50.0,
       "vo2max_running": null,
@@ -5634,6 +5634,43 @@
             "lightSleepSeconds": 14040,
             "remSleepSeconds": 4260,
             "awakeSleepSeconds": 660
+          }
+        }
+      }
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "steps": 2169,
+      "calories": 1571,
+      "distance_km": 1.77,
+      "sleep_hours": "8h 48m",
+      "sleep_score": "94 (EXCELLENT)",
+      "sleep_deep": "1h 16m",
+      "sleep_light": "5h 32m",
+      "sleep_rem": "2h 0m",
+      "sleep_awake": "1m",
+      "hrv": 77,
+      "resting_hr": 52,
+      "body_battery": 99,
+      "stress": 25,
+      "training_readiness": 100,
+      "vo2max_cycling": null,
+      "vo2max_running": null,
+      "moderate_minutes": 0,
+      "vigorous_minutes": 0,
+      "_sync_ok": true,
+      "_raw": {
+        "sleep": {
+          "dailySleepDTO": {
+            "sleepStartTimestampLocal": 1795992060000,
+            "sleepStartTimestampGMT": 1795972260000,
+            "sleepEndTimestampLocal": 1796023800000,
+            "sleepEndTimestampGMT": 1796004000000,
+            "sleepTimeSeconds": 31680,
+            "deepSleepSeconds": 4560,
+            "lightSleepSeconds": 19920,
+            "remSleepSeconds": 7200,
+            "awakeSleepSeconds": 60
           }
         }
       }

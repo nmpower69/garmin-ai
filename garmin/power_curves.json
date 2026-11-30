@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-11-29T13:37:34+00:00",
+  "computed_at": "2026-11-30T15:52:34+00:00",
   "ftp": 213,
   "ftp_status": "Estimated from the last 6 weeks: 95% of best 20-min power (224 W on 2026-11-12) \u2014 Garmin FTP 271 W from 2025-03-04T08:10:35.0 is stale. Updates after every ride; normal rides aren't all-out tests, so true FTP is likely a bit higher.",
   "curves": {
@@ -1339,6 +1339,10 @@
     },
     {
       "date": "2026-11-29",
+      "value": 213
+    },
+    {
+      "date": "2026-11-30",
       "value": 213
     }
   ]
