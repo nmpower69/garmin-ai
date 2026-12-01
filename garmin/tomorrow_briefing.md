@@ -1,20 +1,20 @@
-# Tomorrow's briefing — 2026-12-01 (Ride tomorrow — VO2 refresher (5 × 3 min))
+# Tomorrow's briefing — 2026-12-03 (Ride tomorrow — VO2 refresher (5 × 3 min))
 
 ## Verdict
-- Recovery is green (no flags) — readiness 100 (2026-11-30), HRV 77 (2026-11-30), RHR 52 (2026-11-30)
-- 1 day(s) since last ride (2026-11-29), 6 since last hard effort
+- Recovery is green (no flags) — readiness 93 (2026-12-01), HRV 72 (2026-12-01), RHR 51 (2026-12-01)
+- 1 day(s) since last ride (2026-12-01), 99 since last hard effort
 
-_Last 7d: 3 rides, 176.8 km · avg gap 2.3d · 1d since ride, 6d since hard · today: rest_
+_Last 7d: 3 rides, 168.8 km · avg gap 2.3d · 1d since ride, 99d since hard · today: rest_
 
-_Kolhapur ride hours (5–9 AM): 19.5C, 57% RH, rain 0%, wind 7.9 km/h_
+_Kolhapur ride hours (5–9 AM): 21.8C, 72% RH, rain 0%, wind 8.2 km/h_
 
 ## Ride plan
 - **VO2 refresher (5 × 3 min)** — ≈40 km (≈85 min total)
 - Warmup: 15 min Z1–Z2 + 3 × 30-s openers
-- Main: 5 × 3 min at 172–178 bpm (high Z4/low Z5) with 3-min easy spins between
+- Main: 5 × 3 min at 164–170 bpm (high Z4/low Z5) with 3-min easy spins between
 - Twist: If legs feel great on rep 4, extend rep 5 to 4 min — never add a 6th rep
 - Cooldown: 12–15 min Z1 + stretch
-- Pace: Reps 172–178 bpm; everything else <159 bpm; RPE 8/10 on reps, 3/10 off
+- Pace: Reps 164–170 bpm; everything else <152 bpm; RPE 8/10 on reps, 3/10 off
 
 ## Fuel (bananas / Fast&Up gels / Reload)
 ### Pre
@@ -28,9 +28,9 @@ _Kolhapur ride hours (5–9 AM): 19.5C, 57% RH, rain 0%, wind 7.9 km/h_
 - 500 ml water with 1 Reload within the hour
 
 ## Sleep tonight
-- Lights out: **9:30 PM** (usual 11:09 PM) — target **8.0 h**
+- Lights out: **9:30 PM** (usual 11:05 PM) — target **8.0 h**
 - Anchored to your 5:30 AM alarm: 8.0 h ⇒ lights out 9:30 PM
-- Your recent usual is 11:09 PM — move 15 min earlier every 2 nights
+- Your recent usual is 11:05 PM — move 15 min earlier every 2 nights
 - Screens off 30 min before bed; cool, dark room
 
-_Generated 2026-11-30T15:55:47.729319+00:00 by rules-v1_
+_Generated 2026-12-01T22:55:32.270401+00:00 by rules-v1_

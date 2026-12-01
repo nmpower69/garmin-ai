@@ -1,7 +1,7 @@
 {
-  "computed_at": "2026-11-30T15:52:34+00:00",
-  "ftp": 213,
-  "ftp_status": "Estimated from the last 6 weeks: 95% of best 20-min power (224 W on 2026-11-12) \u2014 Garmin FTP 271 W from 2025-03-04T08:10:35.0 is stale. Updates after every ride; normal rides aren't all-out tests, so true FTP is likely a bit higher.",
+  "computed_at": "2026-12-01T22:54:35+00:00",
+  "ftp": 235,
+  "ftp_status": "Garmin FTP, set 2026-12-01T08:00:46.0",
   "curves": {
     "23856595924": {
       "date": "2026-08-05",
@@ -716,15 +716,29 @@
       "normalizedPower": 170.0,
       "maxPower": 576,
       "npSource": "garmin"
+    },
+    "25251814305": {
+      "date": "2026-12-01",
+      "v": 2,
+      "10s": 507,
+      "30s": 435,
+      "60s": 345,
+      "300s": 209,
+      "1200s": 174,
+      "3600s": 150,
+      "avgPower": 173.0,
+      "normalizedPower": 175.0,
+      "maxPower": 625,
+      "npSource": "garmin"
     }
   },
   "notes": "Rolling bests from Garmin's directPower stream resampled to 1 Hz (pauses removed); a window only counts when completely filled. 10s=neuromuscular, 30-60s=anaerobic, 5m=VO2, 20m\u2248FTP proxy, 1h=endurance. Entries without \"v\": 2 are legacy values.",
   "curve_version": 2,
-  "ftp_source": "estimate",
+  "ftp_source": "garmin",
   "ftp_garmin": {
-    "value": 271,
-    "date": "2025-03-04T08:10:35.0",
-    "is_stale": true
+    "value": 235,
+    "date": "2026-12-01T08:00:46.0",
+    "is_stale": false
   },
   "ftp_estimate": {
     "value": 213,
@@ -1343,6 +1357,14 @@
     },
     {
       "date": "2026-11-30",
+      "value": 213
+    },
+    {
+      "date": "2026-12-01",
+      "value": 213
+    },
+    {
+      "date": "2026-12-02",
       "value": 213
     }
   ]
