@@ -1,61 +1,61 @@
 [
   {
-    "title": "Insight 1: Nov 21 long ride slightly breached easy ceiling by ~1 bpm",
-    "description": "Your 51.8 km ride on Nov 21 averaged 133 bpm, just above your Z1 ceiling of 132 bpm. For joyful base building, keep long rides fully in Z1 (<132 bpm) to boost aerobic efficiency without extra fatigue.",
+    "title": "Insight 1: Easy rides creep into tempo power",
+    "description": "Most of your recent rides show normalized power in zone 2 (164–183 W) rather than zone 1 (<133 W), meaning your 'easy' days are actually moderate efforts. This can blunt recovery and limit adaptation for harder sessions. Aim to keep at least 1–2 weekly rides truly easy (NP <133 W).",
     "badge": "warn",
     "badgeText": "Zone drift"
   },
   {
-    "title": "Insight 2: Nov 24 long ride carried higher vertical load (8.6 m/km)",
-    "description": "The 52.6 km ride on Nov 24 had 450 m elevation (8.6 m/km), steeper than your other long rides (Nov 26: 5.3 m/km, Nov 29: 4.2 m/km). On flat-rolling terrain, this adds muscular load; consider flatter routes for pure endurance days.",
+    "title": "Insight 2: Dec 4 ride packed 525 m elevation into 50 km",
+    "description": "Your December 4 ride delivered 525 m of climbing over 50 km — a solid 10.5 m/km ratio that provides excellent strength stimulus on your flat-rolling roads. This vertical load builds climbing resilience without needing mountains. Keep one such hilly loop per week for fun and strength.",
     "badge": "ok",
-    "badgeText": "Vert load"
+    "badgeText": "Good stimulus"
   },
   {
-    "title": "Insight 3: Four rides in seven days (Nov 26–Dec 2) raises recovery risk",
-    "description": "You rode on Nov 26, 29, Dec 1, and Dec 2 — four sessions in a week. Your readiness dropped from 100 (Nov 30) to 79 (Dec 2). Insert an extra rest day or very easy spin after two consecutive ride days.",
+    "title": "Insight 3: Four rides in six days (Nov 29–Dec 4) crowds recovery",
+    "description": "You rode on Nov 29, Dec 1, Dec 2, and Dec 4 — only one full rest day in that window. Such density risks cumulative fatigue, especially after the Dec 2 interval session. Insert a rest day or very easy spin (<1 h, NP <100 W) after any two consecutive riding days.",
     "badge": "warn",
-    "badgeText": "Density"
+    "badgeText": "Density risk"
   },
   {
-    "title": "Insight 4: VO2max trending up from 50.0 to 51.5 — steady cycling progression",
-    "description": "Cycling VO2max rose from 50.0 (Nov 12) to 51.5 (Dec 2), with a peak of 51.6 on Dec 1. This reflects consistent training stimulus. Keep the current mix of long rides and intervals to continue the trend.",
+    "title": "Insight 4: 20-min power hit 227 W (94% FTP) on Dec 4 — breakthrough",
+    "description": "Your best 20-minute power this block is 227 W on Dec 4, just 14 W below your current FTP of 241 W. This indicates your sustained power is catching up to your threshold estimate. Celebrate the progress and use this as a benchmark for future pacing.",
     "badge": "ok",
-    "badgeText": "Progress"
+    "badgeText": "Fitness gains"
   },
   {
-    "title": "Insight 5: HR and power zones appear aligned but verify LTHR/FTP with a fresh test",
-    "description": "Your HR zones (LTHR 167, max 187) and power zones (FTP 235 W) were set recently. The 20-min power in recent rides (166–200 W) is below 95% of FTP (223 W), suggesting FTP may be high or fatigue present. A 20-min test or ramp test would confirm.",
-    "badge": "warn",
-    "badgeText": "Zone check"
-  },
-  {
-    "title": "Insight 6: Training time likely exceeds 20% hard — aim for more Z1 volume",
-    "description": "Most recent rides show average HR in Z2 (132–152) with peaks into Z4/Z5. For polarized 80/20, make 80% of ride time truly easy (Z1 <132 bpm). Try adding a 60–90 min Z1-only ride weekly and keep intervals focused.",
-    "badge": "warn",
-    "badgeText": "Polarized"
-  },
-  {
-    "title": "Insight 7: Readiness dip on Dec 2 (79) after four rides — listen to the drop",
-    "description": "Readiness fell from 93 (Dec 1) to 79 (Dec 2) with low steps (617) and HRV 67. This signals accumulated fatigue. Prioritize sleep, hydration, and a rest day or gentle walk tomorrow.",
-    "badge": "warn",
-    "badgeText": "Recovery"
-  },
-  {
-    "title": "Insight 8: Strong sprint power (10s peak 856 W on Dec 2) — maintain with fun sprints",
-    "description": "Your 10-second max power reached 856 W (Dec 2 intervals) and 588 W (Nov 24). That’s excellent reactive strength. Keep it sharp with 3–4 playful 10-second sprints every 10 days on a quiet road.",
+    "title": "Insight 5: HR and power zones appear aligned (LTHR 178 ≈ FTP 241)",
+    "description": "Your lactate threshold HR of 178 bpm and FTP of 241 W are consistent with typical relationships for your VO2max of 51.5. No immediate red flags, but a fresh ramp test every 8–12 weeks keeps zones accurate as fitness changes. Next test could confirm or refine both numbers.",
     "badge": "ok",
-    "badgeText": "Strength"
+    "badgeText": "Zones aligned"
   },
   {
-    "title": "Insight 9: VO2max booster — try 4×4 min at 105% FTP (≈247 W) with 4 min easy",
-    "description": "To nudge VO2max above 51.5, do a session like: warm-up, 4×4 min at 245–255 W (or 90–95% max HR ~168–178 bpm), 4 min easy spin between. Once every 10–14 days, replace an interval day.",
+    "title": "Insight 6: Training is ~90% zone 2, only one hard session (Dec 2 intervals)",
+    "description": "Across seven rides, only the Dec 2 workout (4×5 min) provided structured high-intensity work — roughly 4% of total ride time at zone 4+. For 80/20 polarization, add a second weekly quality session (e.g., VO2max intervals or a hard group ride). This will boost VO2max and make easy days feel easier.",
+    "badge": "warn",
+    "badgeText": "Polarity gap"
+  },
+  {
+    "title": "Insight 7: Readiness dipped to 66 on Dec 3 after three rides in four days",
+    "description": "Your readiness score dropped to 66 on Dec 3 following rides on Nov 29, Dec 1, and Dec 2 — a clear signal that cumulative load outpaced recovery. The bounce to 83 on Dec 4 is good, but respect the dip: schedule a mandatory easy day after any three rides in four days.",
+    "badge": "warn",
+    "badgeText": "Recovery flag"
+  },
+  {
+    "title": "Insight 8: 10-sec peak power 856 W (Dec 2) shows strong sprint capacity",
+    "description": "Your maximal 10-second power reached 856 W on Dec 2, indicating excellent neuromuscular sharpness. Maintain this with occasional 5–10 second all-out sprints (e.g., 4×10 s every 2 weeks) — they’re fun, low fatigue, and preserve reactive strength for town-line sprints.",
     "badge": "ok",
-    "badgeText": "VO2max"
+    "badgeText": "Sprint strength"
   },
   {
-    "title": "Insight 10: FTP may be set high — consider a re-test before next block",
-    "description": "FTP 235 W (set Dec 1) implies 20-min power ~223 W, but your best recent 20-min power is 200 W (Nov 24) and others 166–179 W. Fatigue or overestimation possible. A fresh 20-min test or ramp test will give a reliable number for zone setting.",
+    "title": "Insight 9: Add 4×4 min at 270 W (112% FTP) to nudge VO2max higher",
+    "description": "Your cycling VO2max has risen from 50.0 to 51.5 in three weeks — great trend. To continue, include one weekly VO2max set: 4×4 min at 270 W (≈112% FTP) with 4 min easy spinning recovery. Do this on a fresh day, not back-to-back with other hard efforts.",
+    "badge": "ok",
+    "badgeText": "VO2max booster"
+  },
+  {
+    "title": "Insight 10: FTP (241 W) exceeds best 20-min effort (227 W) — consider retest",
+    "description": "Garmin’s FTP of 241 W is 6% higher than 95% of your best 20-min power (227 W × 0.95 ≈ 215 W). This gap suggests FTP may be overestimated, which inflates training zones. A 20-min all-out test (or ramp test) will give a more accurate anchor for your power zones.",
     "badge": "warn",
     "badgeText": "FTP check"
   }

@@ -1,7 +1,7 @@
 {
-  "computed_at": "2026-12-03T04:02:36+00:00",
-  "ftp": 235,
-  "ftp_status": "Garmin FTP, set 2026-12-01T08:00:46.0",
+  "computed_at": "2026-12-04T05:24:43+00:00",
+  "ftp": 241,
+  "ftp_status": "Garmin FTP, set 2026-12-04T08:27:15.0",
   "curves": {
     "23856595924": {
       "date": "2026-08-05",
@@ -744,20 +744,34 @@
       "normalizedPower": 178.0,
       "maxPower": 916,
       "npSource": "garmin"
+    },
+    "25285353298": {
+      "date": "2026-12-04",
+      "v": 2,
+      "10s": 361,
+      "30s": 325,
+      "60s": 308,
+      "300s": 249,
+      "1200s": 227,
+      "3600s": 176,
+      "avgPower": 143.0,
+      "normalizedPower": 183.0,
+      "maxPower": 453,
+      "npSource": "garmin"
     }
   },
   "notes": "Rolling bests from Garmin's directPower stream resampled to 1 Hz (pauses removed); a window only counts when completely filled. 10s=neuromuscular, 30-60s=anaerobic, 5m=VO2, 20m\u2248FTP proxy, 1h=endurance. Entries without \"v\": 2 are legacy values.",
   "curve_version": 2,
   "ftp_source": "garmin",
   "ftp_garmin": {
-    "value": 235,
-    "date": "2026-12-01T08:00:46.0",
+    "value": 241,
+    "date": "2026-12-04T08:27:15.0",
     "is_stale": false
   },
   "ftp_estimate": {
-    "value": 213,
-    "from_20m": 224,
-    "date": "2026-11-12",
+    "value": 216,
+    "from_20m": 227,
+    "date": "2026-12-04",
     "best_60m": 183
   },
   "ftp_history": [
@@ -1384,6 +1398,10 @@
     {
       "date": "2026-12-03",
       "value": 213
+    },
+    {
+      "date": "2026-12-04",
+      "value": 216
     }
   ]
 }
