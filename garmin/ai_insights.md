@@ -1,33 +1,33 @@
-# AI Cycling Insights — 2026-12-04  (via nvidia/nemotron-3-ultra-550b-a55b:free)
+# AI Cycling Insights — 2026-12-05  (via nvidia/nemotron-3-ultra-550b-a55b:free)
 
 _Model: `nvidia/nemotron-3-ultra-550b-a55b:free` via OpenRouter — auto-generated after daily Garmin sync._
 
-### Insight 1: Easy rides creep into tempo power
-Most of your recent rides show normalized power in zone 2 (164–183 W) rather than zone 1 (<133 W), meaning your 'easy' days are actually moderate efforts. This can blunt recovery and limit adaptation for harder sessions. Aim to keep at least 1–2 weekly rides truly easy (NP <133 W).
+### Insight 1: Nov 24 ride breached easy power ceiling by ~11 W
+Your November 24 ride averaged 144 W, which is 11 W above the 133 W (55% FTP) easy ceiling. Keeping easy days truly easy helps recovery and aerobic base. Try capping power at 130 W on your next relaxed spin.
 
 ### Insight 2: Dec 4 ride packed 525 m elevation into 50 km
-Your December 4 ride delivered 525 m of climbing over 50 km — a solid 10.5 m/km ratio that provides excellent strength stimulus on your flat-rolling roads. This vertical load builds climbing resilience without needing mountains. Keep one such hilly loop per week for fun and strength.
+The December 4 ride climbed 525 m over 50 km (10.5 m/km), making it a stealthy strength session. That vertical load explains the higher average power (143 W) and NP (183 W). Enjoy the hills, but count them as moderate effort.
 
-### Insight 3: Four rides in six days (Nov 29–Dec 4) crowds recovery
-You rode on Nov 29, Dec 1, Dec 2, and Dec 4 — only one full rest day in that window. Such density risks cumulative fatigue, especially after the Dec 2 interval session. Insert a rest day or very easy spin (<1 h, NP <100 W) after any two consecutive riding days.
+### Insight 3: Four rides in six days flags recovery sequencing risk
+You rode on Nov 29, Dec 1, Dec 2, and Dec 4 — four sessions in six days with only one rest day. Today's readiness dropped to 27 and HRV fell to 69 ms. Insert an extra easy day or full rest this week.
 
-### Insight 4: 20-min power hit 227 W (94% FTP) on Dec 4 — breakthrough
-Your best 20-minute power this block is 227 W on Dec 4, just 14 W below your current FTP of 241 W. This indicates your sustained power is catching up to your threshold estimate. Celebrate the progress and use this as a benchmark for future pacing.
+### Insight 4: Cycling progression shows VO2max up 1.5 points in three weeks
+Cycling VO2max rose from 50.0 (Nov 14) to 51.5 (Dec 4), and your longest ride reached 63 km on Nov 29. FTP was set at 241 W on Dec 4. Consistent volume is paying off — keep the rhythm.
 
-### Insight 5: HR and power zones appear aligned (LTHR 178 ≈ FTP 241)
-Your lactate threshold HR of 178 bpm and FTP of 241 W are consistent with typical relationships for your VO2max of 51.5. No immediate red flags, but a fresh ramp test every 8–12 weeks keeps zones accurate as fitness changes. Next test could confirm or refine both numbers.
+### Insight 5: HR and power zones appear aligned but warrant a check
+LTHR 178 bpm and FTP 241 W give a plausible 85% max HR at threshold. However, your max HR 208 bpm and recent 5‑min power 253 W (105% FTP) suggest zones may be slightly conservative. A short ramp test could confirm.
 
-### Insight 6: Training is ~90% zone 2, only one hard session (Dec 2 intervals)
-Across seven rides, only the Dec 2 workout (4×5 min) provided structured high-intensity work — roughly 4% of total ride time at zone 4+. For 80/20 polarization, add a second weekly quality session (e.g., VO2max intervals or a hard group ride). This will boost VO2max and make easy days feel easier.
+### Insight 6: Training split looks nicely polarized (~85/15 easy/hard)
+Six of seven recent rides stayed mostly in Z1–Z2 (avg HR 131–146 bpm), while only the Dec 2 intervals (4×5 min) pushed into Z4–Z5. That 85/15 split matches the 80/20 principle for happy improvement.
 
-### Insight 7: Readiness dipped to 66 on Dec 3 after three rides in four days
-Your readiness score dropped to 66 on Dec 3 following rides on Nov 29, Dec 1, and Dec 2 — a clear signal that cumulative load outpaced recovery. The bounce to 83 on Dec 4 is good, but respect the dip: schedule a mandatory easy day after any three rides in four days.
+### Insight 7: Today's readiness 27 and HRV 69 ms signal deep fatigue
+Readiness plummeted from 100 (Nov 30) to 27 today, with RHR up 6 bpm and sleep only 6h 23m. Stress is low (18) but the body is asking for a pause. Take a full rest day or a very gentle coffee ride.
 
-### Insight 8: 10-sec peak power 856 W (Dec 2) shows strong sprint capacity
-Your maximal 10-second power reached 856 W on Dec 2, indicating excellent neuromuscular sharpness. Maintain this with occasional 5–10 second all-out sprints (e.g., 4×10 s every 2 weeks) — they’re fun, low fatigue, and preserve reactive strength for town-line sprints.
+### Insight 8: Sprint power is strong — 10 s peak 856 W on Dec 2
+Your 10‑second max of 856 W (3.55 W/kg if ~70 kg) shows good neuromuscular sharpness. Maintain it with a few 8‑second all‑out sprints every 10‑14 days on a quiet road.
 
-### Insight 9: Add 4×4 min at 270 W (112% FTP) to nudge VO2max higher
-Your cycling VO2max has risen from 50.0 to 51.5 in three weeks — great trend. To continue, include one weekly VO2max set: 4×4 min at 270 W (≈112% FTP) with 4 min easy spinning recovery. Do this on a fresh day, not back-to-back with other hard efforts.
+### Insight 9: VO2max booster — try 3×4 min at 260–280 W once a week
+To nudge VO2max above 52, add a session like 3×4 min at 108–116% FTP (260–280 W) with 4 min easy recovery. Do this on a fresh day, not after a long ride.
 
-### Insight 10: FTP (241 W) exceeds best 20-min effort (227 W) — consider retest
-Garmin’s FTP of 241 W is 6% higher than 95% of your best 20-min power (227 W × 0.95 ≈ 215 W). This gap suggests FTP may be overestimated, which inflates training zones. A 20-min all-out test (or ramp test) will give a more accurate anchor for your power zones.
+### Insight 10: FTP 241 W set Dec 4 — retest in 4–6 weeks or use 20‑min effort
+Your best 20‑min power is 227 W (94% of FTP) from Dec 4, and 5‑min power 253 W (105%). If 20‑min efforts feel manageable, a formal 20‑min test in January will keep zones accurate.
