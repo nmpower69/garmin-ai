@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-05T19:02:43.598423+05:30",
+  "generated_at": "2026-12-06T19:16:31.929267+05:30",
   "date_range": [
     "2026-07-01",
-    "2026-12-05"
+    "2026-12-06"
   ],
   "profile": {
     "vo2max": {
       "cycling": {
-        "value": 51.5,
-        "date": "2026-12-04"
+        "value": 51.9,
+        "date": "2026-12-06"
       },
       "running": {
-        "value": 51.5,
-        "date": "2026-12-04"
+        "value": 51.9,
+        "date": "2026-12-06"
       }
     },
     "ftp": {
@@ -5825,9 +5825,9 @@
     },
     "2026-12-05": {
       "date": "2026-12-05",
-      "steps": 624,
-      "calories": 883,
-      "distance_km": 0.51,
+      "steps": 4092,
+      "calories": 2099,
+      "distance_km": 3.33,
       "sleep_hours": "6h 23m",
       "sleep_score": "77 (FAIR)",
       "sleep_deep": "1h 12m",
@@ -5835,9 +5835,9 @@
       "sleep_rem": "1h 0m",
       "sleep_awake": "2m",
       "hrv": 69,
-      "resting_hr": 56,
+      "resting_hr": 52,
       "body_battery": 81,
-      "stress": 18,
+      "stress": 26,
       "training_readiness": 27,
       "vo2max_cycling": null,
       "vo2max_running": null,
@@ -5856,6 +5856,43 @@
             "lightSleepSeconds": 15120,
             "remSleepSeconds": 3600,
             "awakeSleepSeconds": 120
+          }
+        }
+      }
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "steps": 903,
+      "calories": 2350,
+      "distance_km": 62.81,
+      "sleep_hours": "6h 10m",
+      "sleep_score": "79 (FAIR)",
+      "sleep_deep": "1h 35m",
+      "sleep_light": "3h 17m",
+      "sleep_rem": "1h 19m",
+      "sleep_awake": "3m",
+      "hrv": 72,
+      "resting_hr": 51,
+      "body_battery": 93,
+      "stress": 16,
+      "training_readiness": 56,
+      "vo2max_cycling": 51.9,
+      "vo2max_running": 51.9,
+      "moderate_minutes": 11,
+      "vigorous_minutes": 83,
+      "_sync_ok": true,
+      "_raw": {
+        "sleep": {
+          "dailySleepDTO": {
+            "sleepStartTimestampLocal": 1796512320000,
+            "sleepStartTimestampGMT": 1796492520000,
+            "sleepEndTimestampLocal": 1796534729000,
+            "sleepEndTimestampGMT": 1796514929000,
+            "sleepTimeSeconds": 22229,
+            "deepSleepSeconds": 5700,
+            "lightSleepSeconds": 11820,
+            "remSleepSeconds": 4740,
+            "awakeSleepSeconds": 180
           }
         }
       }
@@ -7171,6 +7208,28 @@
         "maxPower": 453.0,
         "normalizedPower": 183.0,
         "max20MinPower": 226.79
+      }
+    },
+    {
+      "id": "25305665724",
+      "date": "2026-12-06",
+      "name": "Kolhapur Road Cycling",
+      "sport": "road_biking",
+      "duration": "2h 0m",
+      "duration_seconds": 7241.0322265625,
+      "distance_km": 62.07,
+      "calories": 1171.0,
+      "avg_hr": 140.0,
+      "max_hr": 157.0,
+      "elevation_gain": 288.0,
+      "vo2max": 52.0,
+      "_raw": {
+        "activityId": 25305665724,
+        "elevationGain": 288.0,
+        "averagePower": 136.0,
+        "maxPower": 597.0,
+        "normalizedPower": 157.0,
+        "max20MinPower": 168.83666666666667
       }
     }
   ]
