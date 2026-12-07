@@ -1,23 +1,31 @@
-# Tomorrow's briefing — 2026-12-07 (Rest day)
+# Tomorrow's briefing — 2026-12-08 (Ride tomorrow — VO2 refresher (5 × 3 min))
 
 ## Verdict
-- Today's ride was big (62 km, avg HR 140) — body needs absorption time
+- Recovery is green (no flags) — readiness 70 (2026-12-07), HRV 74 (2026-12-07), RHR 51 (2026-12-07)
+- 1 day(s) since last ride (2026-12-06), 99 since last hard effort
 
-_Last 7d: 4 rides, 187.8 km · avg gap 2.0d · 0d since ride, 99d since hard · today: 62 km, avg HR 140_
+_Last 7d: 4 rides, 187.8 km · avg gap 2.0d · 1d since ride, 99d since hard · today: rest_
 
-_Kolhapur ride hours (5–9 AM): 22.1C, 68% RH, rain 0%, wind 6.6 km/h_
+_Kolhapur ride hours (5–9 AM): 21.3C, 65% RH, rain 0%, wind 8.3 km/h_
 
-## Rest plan
-- No bike. 20–30 min easy walk (conversational pace, <5k steps extra) OR full couch — your call
-- 5-min mobility: calves, quads, hip flexors, thoracic opener
-- If legs feel heavy: 10 min easy spin with zero resistance is allowed, HR <130
-- Normal food + the hydration above; early night beats everything
+## Ride plan
+- **VO2 refresher (5 × 3 min)** — ≈40 km (≈85 min total)
+- Warmup: 15 min Z1–Z2 + 3 × 30-s openers
+- Main: 5 × 3 min at 183–189 bpm (high Z4/low Z5) with 3-min easy spins between
+- Twist: If legs feel great on rep 4, extend rep 5 to 4 min — never add a 6th rep
+- Cooldown: 12–15 min Z1 + stretch
+- Pace: Reps 183–189 bpm; everything else <169 bpm; RPE 8/10 on reps, 3/10 off
 
 ## Fuel (bananas / Fast&Up gels / Reload)
+### Pre
+- Tonight (night before): carb-forward dinner — rice/roti + dal/paneer/eggs, plus 1 extra roti — tomorrow is long/hard
+- 5:30 AM +5 min on waking: 1 banana + 250–500 ml water with Reload — nothing heavy, wheels roll 6:20 AM
+### During
+- 1 × 500–750 ml bottle(s) with Reload (1 serving per bottle, ~1 bottle/hr)
+- 1 × Fast&Up energy gel (~1 per 40–45 min after the first hour)
 ### Post
-- Eat normally; keep 1–2 bananas in the day as usual
-- 2–3 L water through the day + 1 Reload serving in the afternoon bottle
-- Dinner with protein + carbs — recovery is built overnight
+- Within 30–60 min: 1–2 bananas + a protein-rich meal
+- 500 ml water with 1 Reload within the hour
 
 ## Sleep tonight
 - Lights out: **9:30 PM** (usual 11:12 PM) — target **8.0 h**
@@ -26,4 +34,4 @@ _Kolhapur ride hours (5–9 AM): 22.1C, 68% RH, rain 0%, wind 6.6 km/h_
 - You're running a small sleep debt — tonight matters more than usual
 - Screens off 30 min before bed; cool, dark room
 
-_Generated 2026-12-06T13:48:34.179503+00:00 by rules-v1_
+_Generated 2026-12-07T15:58:47.126877+00:00 by rules-v1_

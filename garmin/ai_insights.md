@@ -1,6 +1,8 @@
-# AI Cycling Insights — 2026-12-06  (via nvidia/nemotron-3-ultra-550b-a55b:free)
+# AI Cycling Insights — showing last successful set
 
-_Model: `nvidia/nemotron-3-ultra-550b-a55b:free` via OpenRouter — auto-generated after daily Garmin sync._
+_AI generation failed 2026-12-07T15:58:46.958709: All models failed. Last: particle-ai/particle-1:free: 429 {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Particle AI","is_byok":false,"provider_error_code":"admission_queue_timeout","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry shortly, add your own provider key to use your own limits (https://openrou_
+
+The insights below are from the previous successful run. Garmin data in `garmin/data.json` is still fresh.
 
 ### Insight 1: Easy rides staying nicely under Z1 ceiling
 Your last seven long rides (Nov 24–Dec 6) all averaged 131–146 bpm, well below your Z1 ceiling of 148 bpm. That means you’re truly keeping easy days easy — great for happiness and aerobic base.
