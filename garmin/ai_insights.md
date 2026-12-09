@@ -1,33 +1,33 @@
-# AI Cycling Insights — 2026-12-08  (via nvidia/nemotron-3-ultra-550b-a55b:free)
+# AI Cycling Insights — 2026-12-09  (via meta/muse-ember-1.1:free)
 
-_Model: `nvidia/nemotron-3-ultra-550b-a55b:free` via OpenRouter — auto-generated after daily Garmin sync._
+_Model: `meta/muse-ember-1.1:free` via OpenRouter — auto-generated after daily Garmin sync._
 
-### Insight 1: Dec 4 ride pushed hard — NP 183W above Z2
-Your Dec 4 endurance ride hit NP 183W (76% FTP) with 20‑min power at 227W (94% FTP), creeping into threshold zones. For joyful riding, keep most long rides in Z1‑Z2 (power <181W, HR <160) so they feel easy and refreshing.
+### Insight 1: Dec 4 easy ride crept above the easy ceiling
+Your easy ceiling is under 140 bpm in Zone 1, but the Dec 4 ride averaged 144 bpm for 1h 58m and Nov 26 averaged 146 bpm. Dec 8 at 127 bpm average shows you can keep it truly joyful and conversational, so aim for that feel on recovery rides.
 
-### Insight 2: Dec 4 long ride had highest vertical load
-The 50 km ride on Dec 4 packed 525 m elevation (10.5 m/km) — the steepest recent outing. That’s a great strength stimulus, but pair it with an extra easy day or light spin to let legs absorb the climbing work.
+### Insight 2: Dec 4 long ride had double the climbing
+Dec 4 climbed 525m in 50.05km, well above your usual 236-325m on 45-63km rides like Nov 29 and Dec 6. That extra vertical load likely explains the higher effort despite a similar duration, so treat hilly days as your harder day that week.
 
-### Insight 3: Four rides in last 7 days flags density
-You rode Dec 2, 4, 6, and 8 — four sessions in a week. That’s a high frequency for a casual rider; consider a full rest day or a 30‑min coffee‑pace spin after Dec 8 to reset fatigue and keep motivation high.
+### Insight 3: Five rides in eight days to Dec 6
+You rode Nov 29, Dec 1, Dec 2, Dec 4 and Dec 6, including back-to-back Dec 1-2 and a hard Dec 4 after intervals. For a restarted, happiness-focused rider, spacing rides with at least one easy or rest day between will keep the fun up and let fitness sink in.
 
-### Insight 4: VO2max climbing — 50.0 to 51.9 in 3 weeks
-Cycling VO2max rose from 50.0 (Nov 29) to 51.9 (Dec 8) alongside FTP set at 241W on Dec 4. Your 20‑min best of 227W (Dec 4) hints FTP may be ~215‑220W — steady, happy progress without pressure.
+### Insight 4: Steady 2-hour base, no rush to go longer
+Your last seven rides total about 343km, with long rides holding at 61-63km and 2h 0m on Nov 26, Nov 29 and Dec 6. That consistency is great progress after a break and well within your under-3h preference, so keep the long ride enjoyable rather than chasing distance.
 
-### Insight 5: Zone model check — Dec 4 hit 94% FTP for 20 min
-HR zones (LTHR 178) and power zones (FTP 241W) align on paper, but the Dec 4 ride held 227W for 20 min (94% FTP), suggesting FTP might be set a touch high. A fresh 20‑min test or ramp test would confirm zones for accurate easy/hard splits.
+### Insight 5: Check zones against Dec 4 power
+Garmin set FTP at 241W on Dec 4 and HR Zone 2 starts at 140 bpm, yet your Dec 4 20-minute best was 227W and most rides sit at NP 157-183W. A relaxed re-check of FTP and heart rate zones in a few weeks will make easy days feel easier and hard days feel right.
 
-### Insight 6: Polarized balance ~80/20 easy/hard
-Most rides (Nov 26, 29, Dec 1, 2, 6, 8) averaged HR 127‑146 bpm — solidly in Z1‑Z2. Only Dec 4 added significant Z3‑Z4 time. That’s a healthy 80/20 split; just guard easy days from creeping up.
+### Insight 6: Mostly grey-zone, not yet 80/20 polarized
+Most rides average 138-146 bpm with NP 170-183W, which is moderate rather than truly easy or hard, except Dec 2 intervals and the easy Dec 8 ride at 127 bpm. Shifting more time to under 140 bpm and keeping just one clearly harder session weekly will better match the joyful 80/20 idea.
 
-### Insight 7: Readiness dipped to 27 on Dec 5 post‑hard ride
-After the Dec 4 effort, readiness dropped to 27 (Dec 5) with HRV 69 and fair sleep. By Dec 7‑8 readiness rebounded to 70‑68. When readiness falls below 50, choose a rest day or very easy spin — your body will thank you.
+### Insight 7: Sleep is the main recovery lever
+HRV stayed stable at 69-74ms and resting HR at 50-54 bpm from Dec 3-8, which is reassuring, but sleep was only FAIR at 6h 1m to 6h 38m on five of those nights. Protecting one longer night like Dec 7 at 8h 8m before your long ride may help more than any training tweak.
 
-### Insight 8: Sprint power strong — 856W 10s peak Dec 2
-Your 10‑second max of 856W (Dec 2 intervals) shows excellent reactive power. To turn that into climbing resilience, add 1‑2 weekly gym sessions (squats, lunges) or on‑bike low‑cadence intervals (5×3 min at 60‑70 rpm).
+### Insight 8: Short sprint power fading, 5-min strength strong
+Your 10-second best fell from 507W on Dec 1 to 276W on Dec 8, while Dec 4 showed a strong 5-minute 249W. For happy, strong riding try occasional seated low-cadence spins on flat-rolling Kolhapur roads to build leg strength without all-out sprints.
 
-### Insight 9: VO2max booster — 4×4 min at 106‑120% FTP
-To nudge VO2max above 52, try one fun weekly session: 4×4 min at 255‑290W (106‑120% of 241W FTP) with 4 min easy spinning between. Pick a scenic loop, enjoy the effort, and keep it playful.
+### Insight 9: VO2 max up to 51.9, add playful 3-min efforts
+Cycling VO2 max rose from 50.0 on Nov 29 to 51.9 on Dec 6-8, a nice trend. Once a week, 4-6 repeats of 3 minutes at Zone 3-4 power around 217-253W with easy spins between can nudge it further while keeping rides fun.
 
-### Insight 10: FTP may be high — 20‑min best 227W suggests ~215W
-Current FTP 241W (set Dec 4) gives 95% of 20‑min power = 215W, yet your best 20‑min is 227W (Dec 4) and 1‑hr power only 176W. A new 20‑min test or ramp test will set zones that make every ride feel right.
+### Insight 10: FTP 241W looks optimistic vs 20-min best
+Your best 20-minute power was 227W on Dec 4 and best 1-hour was 176W that day, below the Garmin FTP of 241W set Dec 4. Try friendly 2 x 20 minutes at about 215-225W on a familiar route to confirm a realistic FTP for pacing long rides.
