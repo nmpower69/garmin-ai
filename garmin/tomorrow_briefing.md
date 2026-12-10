@@ -1,12 +1,12 @@
-# Tomorrow's briefing — 2026-12-10 (Ride tomorrow — VO2 refresher (5 × 3 min))
+# Tomorrow's briefing — 2026-12-12 (Ride tomorrow — VO2 refresher (5 × 3 min))
 
 ## Verdict
-- Recovery is green (no flags) — readiness 68 (2026-12-08), HRV 71 (2026-12-08), RHR 51 (2026-12-08)
-- 1 day(s) since last ride (2026-12-08), 99 since last hard effort
+- Recovery is green (no flags) — readiness 71 (2026-12-10), HRV 76 (2026-12-10), RHR 51 (2026-12-10)
+- 1 day(s) since last ride (2026-12-10), 99 since last hard effort
 
-_Last 7d: 3 rides, 143.6 km · avg gap 2.1d · 1d since ride, 99d since hard · today: rest_
+_Last 7d: 3 rides, 144.6 km · avg gap 2.1d · 1d since ride, 99d since hard · today: rest_
 
-_Kolhapur ride hours (5–9 AM): 20.7C, 56% RH, rain 0%, wind 6.3 km/h_
+_Kolhapur ride hours (5–9 AM): 21.9C, 52% RH, rain 0%, wind 2.2 km/h_
 
 ## Ride plan
 - **VO2 refresher (5 × 3 min)** — ≈40 km (≈85 min total)
@@ -28,9 +28,10 @@ _Kolhapur ride hours (5–9 AM): 20.7C, 56% RH, rain 0%, wind 6.3 km/h_
 - 500 ml water with 1 Reload within the hour
 
 ## Sleep tonight
-- Lights out: **9:30 PM** (usual 11:12 PM) — target **8.0 h**
+- Lights out: **9:30 PM** (usual 11:07 PM) — target **8.0 h**
 - Anchored to your 5:30 AM alarm: 8.0 h ⇒ lights out 9:30 PM
-- Your recent usual is 11:12 PM — move 15 min earlier every 2 nights
+- Your recent usual is 11:07 PM — move 15 min earlier every 2 nights
+- You're running a small sleep debt — tonight matters more than usual
 - Screens off 30 min before bed; cool, dark room
 
-_Generated 2026-12-09T18:13:15.717487+00:00 by rules-v1_
+_Generated 2026-12-10T19:58:57.393820+00:00 by rules-v1_

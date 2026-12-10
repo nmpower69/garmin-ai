@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-09T23:38:07.283594+05:30",
+  "generated_at": "2026-12-11T01:26:24.272601+05:30",
   "date_range": [
     "2026-07-01",
-    "2026-12-09"
+    "2026-12-11"
   ],
   "profile": {
     "vo2max": {
       "cycling": {
-        "value": 51.9,
-        "date": "2026-12-08"
+        "value": 52.1,
+        "date": "2026-12-10"
       },
       "running": {
-        "value": 51.9,
-        "date": "2026-12-08"
+        "value": 52.1,
+        "date": "2026-12-10"
       }
     },
     "ftp": {
@@ -5936,9 +5936,9 @@
     },
     "2026-12-08": {
       "date": "2026-12-08",
-      "steps": 2753,
-      "calories": 1818,
-      "distance_km": 33.73,
+      "steps": 6809,
+      "calories": 2657,
+      "distance_km": 37.03,
       "sleep_hours": "6h 1m",
       "sleep_score": "77 (FAIR)",
       "sleep_deep": "1h 18m",
@@ -5948,7 +5948,7 @@
       "hrv": 71,
       "resting_hr": 51,
       "body_battery": 88,
-      "stress": 17,
+      "stress": 23,
       "training_readiness": 68,
       "vo2max_cycling": 51.9,
       "vo2max_running": 51.9,
@@ -5973,6 +5973,80 @@
     },
     "2026-12-09": {
       "date": "2026-12-09",
+      "steps": 9307,
+      "calories": 2264,
+      "distance_km": 7.59,
+      "sleep_hours": "6h 46m",
+      "sleep_score": "77 (FAIR)",
+      "sleep_deep": "1h 8m",
+      "sleep_light": "4h 24m",
+      "sleep_rem": "1h 14m",
+      "sleep_awake": "29m",
+      "hrv": 67,
+      "resting_hr": 52,
+      "body_battery": 87,
+      "stress": 35,
+      "training_readiness": 58,
+      "vo2max_cycling": null,
+      "vo2max_running": null,
+      "moderate_minutes": 0,
+      "vigorous_minutes": 0,
+      "_sync_ok": true,
+      "_raw": {
+        "sleep": {
+          "dailySleepDTO": {
+            "sleepStartTimestampLocal": 1796772360000,
+            "sleepStartTimestampGMT": 1796752560000,
+            "sleepEndTimestampLocal": 1796798460000,
+            "sleepEndTimestampGMT": 1796778660000,
+            "sleepTimeSeconds": 24360,
+            "deepSleepSeconds": 4080,
+            "lightSleepSeconds": 15840,
+            "remSleepSeconds": 4440,
+            "awakeSleepSeconds": 1740
+          }
+        }
+      }
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "steps": 2054,
+      "calories": 1413,
+      "distance_km": 52.69,
+      "sleep_hours": "6h 44m",
+      "sleep_score": "80 (GOOD)",
+      "sleep_deep": "1h 13m",
+      "sleep_light": "3h 46m",
+      "sleep_rem": "1h 45m",
+      "sleep_awake": "1m",
+      "hrv": 76,
+      "resting_hr": 51,
+      "body_battery": 94,
+      "stress": 35,
+      "training_readiness": 71,
+      "vo2max_cycling": 52.1,
+      "vo2max_running": 52.1,
+      "moderate_minutes": 12,
+      "vigorous_minutes": 73,
+      "_sync_ok": true,
+      "_raw": {
+        "sleep": {
+          "dailySleepDTO": {
+            "sleepStartTimestampLocal": 1796856360000,
+            "sleepStartTimestampGMT": 1796836560000,
+            "sleepEndTimestampLocal": 1796880660000,
+            "sleepEndTimestampGMT": 1796860860000,
+            "sleepTimeSeconds": 24240,
+            "deepSleepSeconds": 4380,
+            "lightSleepSeconds": 13560,
+            "remSleepSeconds": 6300,
+            "awakeSleepSeconds": 60
+          }
+        }
+      }
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
       "steps": null,
       "calories": "N/A",
       "distance_km": "N/A",
@@ -7363,6 +7437,28 @@
         "maxPower": 373.0,
         "normalizedPower": 142.0,
         "max20MinPower": 149.64666666666668
+      }
+    },
+    {
+      "id": "25348668577",
+      "date": "2026-12-10",
+      "name": "Kolhapur Road Cycling",
+      "sport": "road_biking",
+      "duration": "1h 45m",
+      "duration_seconds": 6343.56591796875,
+      "distance_km": 51.02,
+      "calories": 1051.0,
+      "avg_hr": 138.0,
+      "max_hr": 162.0,
+      "elevation_gain": 311.0,
+      "vo2max": 52.0,
+      "_raw": {
+        "activityId": 25348668577,
+        "elevationGain": 311.0,
+        "averagePower": 140.0,
+        "maxPower": 656.0,
+        "normalizedPower": 167.0,
+        "max20MinPower": 171.6075
       }
     }
   ]

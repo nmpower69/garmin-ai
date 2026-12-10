@@ -1,41 +1,41 @@
 You are a cycling coach for a casual happiness rider, not a racer. The rider is a cyclist (outdoor road_biking), restarted after a break, never rides >3h, wants joyful improvement.
 
-Context: Today is 2026-12-09. Data window last 7-30 days. The rider is in Kolhapur, India, flat-rolling terrain.
+Context: Today is 2026-12-11. Data window last 7-30 days. The rider is in Kolhapur, India, flat-rolling terrain.
 
 Daily wellness last 7 days:
-2026-12-03: steps=4570 sleep=7h 44m (94 (EXCELLENT)) hrv=74 rhr=50 bb=99 stress=33 readiness=66
-2026-12-04: steps=4977 sleep=6h 38m (79 (FAIR)) hrv=73 rhr=54 bb=87 stress=44 readiness=83
 2026-12-05: steps=4092 sleep=6h 23m (77 (FAIR)) hrv=69 rhr=52 bb=81 stress=26 readiness=27
 2026-12-06: steps=1277 sleep=6h 10m (79 (FAIR)) hrv=72 rhr=51 bb=93 stress=18 readiness=56
 2026-12-07: steps=4848 sleep=8h 8m (95 (EXCELLENT)) hrv=74 rhr=51 bb=100 stress=31 readiness=70
-2026-12-08: steps=2753 sleep=6h 1m (77 (FAIR)) hrv=71 rhr=51 bb=88 stress=17 readiness=68
-2026-12-09: steps=None sleep=N/A (N/A) hrv=N/A rhr=N/A bb=N/A stress=N/A readiness=N/A
+2026-12-08: steps=6809 sleep=6h 1m (77 (FAIR)) hrv=71 rhr=51 bb=88 stress=23 readiness=68
+2026-12-09: steps=9307 sleep=6h 46m (77 (FAIR)) hrv=67 rhr=52 bb=87 stress=35 readiness=58
+2026-12-10: steps=2054 sleep=6h 44m (80 (GOOD)) hrv=76 rhr=51 bb=94 stress=35 readiness=71
+2026-12-11: steps=None sleep=N/A (N/A) hrv=N/A rhr=N/A bb=N/A stress=N/A readiness=N/A
 
 Recent rides last 7:
-2026-11-26 Kolhapur Road Cycling 61.11km 1h 59m avgHR=146.0 maxHR=171.0 elev=325.0 cals=1104.0
 2026-11-29 Kolhapur Road Cycling 63.07km 2h 0m avgHR=143.0 maxHR=166.0 elev=265.0 cals=1102.0
 2026-12-01 Kolhapur Road Cycling 44.66km 1h 29m avgHR=138.0 maxHR=182.0 elev=236.0 cals=865.0
 2026-12-02 Kolhapur - Intervals 4 x 5:00 31.03km 1h 9m avgHR=131.0 maxHR=186.0 elev=166.0 cals=571.0
 2026-12-04 Kolhapur Road Cycling 50.05km 1h 58m avgHR=144.0 maxHR=184.0 elev=525.0 cals=1196.0
 2026-12-06 Kolhapur Road Cycling 62.07km 2h 0m avgHR=140.0 maxHR=157.0 elev=288.0 cals=1171.0
 2026-12-08 Kolhapur Road Cycling 31.5km 1h 7m avgHR=127.0 maxHR=154.0 elev=157.0 cals=571.0
+2026-12-10 Kolhapur Road Cycling 51.02km 1h 45m avgHR=138.0 maxHR=162.0 elev=311.0 cals=1051.0
 
 Best power per ride (real directPower rolling maxima):
-2026-11-26 21176: 10s=379 30s=322 60s=275 5m=206 20m=179 1h=166 avg=154.0 NP=177.0 max=421
 2026-11-29 68970: 10s=398 30s=317 60s=234 5m=190 20m=170 1h=160 avg=153.0 NP=170.0 max=576
 2026-12-01 14305: 10s=507 30s=435 60s=345 5m=209 20m=174 1h=150 avg=173.0 NP=175.0 max=625
 2026-12-02 53874: 10s=856 30s=551 60s=354 5m=190 20m=166 1h=117 avg=112.0 NP=178.0 max=916
 2026-12-04 53298: 10s=361 30s=325 60s=308 5m=249 20m=227 1h=176 avg=143.0 NP=183.0 max=453
 2026-12-06 65724: 10s=278 30s=230 60s=220 5m=181 20m=169 1h=153 avg=136.0 NP=157.0 max=597
 2026-12-08 14610: 10s=276 30s=253 60s=201 5m=164 20m=150 1h=120 avg=117.0 NP=142.0 max=373
+2026-12-10 68577: 10s=492 30s=311 60s=267 5m=197 20m=172 1h=153 avg=140.0 NP=167.0 max=656
 
 Physiology (from Garmin, latest sync):
 HR zones (Garmin CYCLING LACTATE_THRESHOLD; LTHR 178, max HR 197): Z1<140, Z2 140-160, Z3 160-169, Z4 169-173, Z5>173 bpm.
 FTP 241 W — Garmin FTP, set 2026-12-04T08:27:15.0
 Power zones from that FTP: Z1<133, Z2 133-181, Z3 181-217, Z4 217-253, Z5 253-289, Z6 289-362, Z7>362 W.
-VO2 max (cycling, Garmin): 51.9 as of 2026-12-08.
-VO2 max (running, Garmin): 51.9 as of 2026-12-08.
-Cycling VO2 max updates in window: 2026-11-21: 51.0, 2026-11-23: 50.9, 2026-11-24: 51.0, 2026-11-26: 51.0, 2026-11-29: 50.0, 2026-12-01: 51.6, 2026-12-02: 51.5, 2026-12-04: 51.5, 2026-12-06: 51.9, 2026-12-08: 51.9
+VO2 max (cycling, Garmin): 52.1 as of 2026-12-10.
+VO2 max (running, Garmin): 52.1 as of 2026-12-10.
+Cycling VO2 max updates in window: 2026-11-23: 50.9, 2026-11-24: 51.0, 2026-11-26: 51.0, 2026-11-29: 50.0, 2026-12-01: 51.6, 2026-12-02: 51.5, 2026-12-04: 51.5, 2026-12-06: 51.9, 2026-12-08: 51.9, 2026-12-10: 52.1
 Training readiness, HRV, RHR, sleep are volatile day to day — look at trends, not single days.
 
 Task: Generate exactly 10 insights as JSON array. Each insight must have: "title" (short, like "Insight 1: Aug 12 ride breached easy ceiling by ~8 bpm") and "description" (2-3 sentences, plain English, specific to cycling, referencing actual dates/numbers above, actionable for happiness). Make them parallel to these running examples but cycling-appropriate:
