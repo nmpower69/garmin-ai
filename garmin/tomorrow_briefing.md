@@ -1,12 +1,12 @@
-# Tomorrow's briefing — 2026-12-12 (Ride tomorrow — VO2 refresher (5 × 3 min))
+# Tomorrow's briefing — 2026-12-13 (Ride tomorrow — VO2 refresher (5 × 3 min))
 
 ## Verdict
 - Recovery is green (no flags) — readiness 71 (2026-12-10), HRV 76 (2026-12-10), RHR 51 (2026-12-10)
-- 1 day(s) since last ride (2026-12-10), 99 since last hard effort
+- 2 day(s) since last ride (2026-12-10), 99 since last hard effort
 
-_Last 7d: 3 rides, 144.6 km · avg gap 2.1d · 1d since ride, 99d since hard · today: rest_
+_Last 7d: 3 rides, 144.6 km · avg gap 2.1d · 2d since ride, 99d since hard · today: rest_
 
-_Kolhapur ride hours (5–9 AM): 21.9C, 52% RH, rain 0%, wind 2.2 km/h_
+_Kolhapur ride hours (5–9 AM): 21.4C, 66% RH, rain 0%, wind 4.0 km/h_
 
 ## Ride plan
 - **VO2 refresher (5 × 3 min)** — ≈40 km (≈85 min total)
@@ -34,4 +34,4 @@ _Kolhapur ride hours (5–9 AM): 21.9C, 52% RH, rain 0%, wind 2.2 km/h_
 - You're running a small sleep debt — tonight matters more than usual
 - Screens off 30 min before bed; cool, dark room
 
-_Generated 2026-12-10T19:58:57.393820+00:00 by rules-v1_
+_Generated 2026-12-11T21:14:52.261725+00:00 by rules-v1_
