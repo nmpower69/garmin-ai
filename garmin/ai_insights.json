@@ -1,61 +1,61 @@
 [
   {
-    "title": "Insight 1: Dec 4 easy ride crept above your easy ceiling",
-    "description": "Your Garmin Z1 easy ceiling is 140 bpm, but the Dec 4 ride averaged 144 bpm for 1h 58m and the Nov 29 ride averaged 143 bpm. Those were meant to feel joyful and conversational, so try keeping most flat-rolling Kolhapur rides under 140 bpm and save hard efforts for short, planned bursts.",
+    "title": "Insight 1: Nov 29 ride averaged 143 bpm, 3 bpm above easy ceiling (Z1<140)",
+    "description": "Your 63 km ride on 2026-11-29 had an average heart rate of 143 bpm, pushing just into zone 2 instead of staying in the recovery zone 1. Keeping easy rides below 140 bpm helps preserve freshness for harder sessions.",
     "badge": "warn",
-    "badgeText": "Easy too hard"
+    "badgeText": "Zone drift"
   },
   {
-    "title": "Insight 2: Dec 4 long ride carried unusual climbing load",
-    "description": "Dec 4 climbed 525m in 50.05 km, roughly double your typical 157m to 311m rides like Dec 8 at 157m and Dec 10 at 311m. That extra vertical load explains the higher avg HR of 144 bpm, so treat climbs like that as a bigger day and follow it with a truly easy spin or rest.",
+    "title": "Insight 2: Dec 4 ride packed 525 m climbing in 50 km (10.5 m/km), high for your usual flat routes",
+    "description": "The 50 km ride on 2026-12-04 accumulated 525 m of elevation, giving a climbing density of about 10.5 m per km — noticeably steeper than your typical 5‑6 m/km on other days. That extra vertical load likely contributed to the higher average power (NP 183 W) and fatigue.",
     "badge": "warn",
-    "badgeText": "Vert load"
+    "badgeText": "High vert"
   },
   {
-    "title": "Insight 3: Five rides in nine days is a dense restart week",
-    "description": "You rode Dec 2, 4, 6, 8, and 10, with Dec 11-12 wellness data missing, after restarting after a break. Recovery markers stayed stable with RHR 51-52 bpm and HRV 67-76, but keep the joyful pattern to 3-4 rides per week with at least one easy day between harder efforts.",
+    "title": "Insight 3: Seven rides in 12 days (Nov 29–Dec 10) leaves little recovery; consider a rest day after Dec 10",
+    "description": "You logged rides on 2026-11-29, 12-01, 12-02, 12-04, 12-06, 12-08 and 12-10 — essentially every other day. Such density compresses adaptation windows and shows up in your dropping HRV (74→62 ms) and readiness scores.",
     "badge": "warn",
-    "badgeText": "Ride density"
+    "badgeText": "Density"
   },
   {
-    "title": "Insight 4: Steady cycling progression since late November",
-    "description": "Your cycling VO2 max rose from 50.9 on Nov 23 to 52.1 on Dec 10, while ride length held comfortably at 44.66 km to 63.07 km without exceeding 2h. That is happy, sustainable progress for a rider who never rides over 3h, so keep building distance slowly and enjoyably rather than chasing volume.",
+    "title": "Insight 4: VO2max climbed from 50.9 to 52.1 in three weeks; FTP 241 W set Dec 4 reflects solid gains",
+    "description": "Garmin’s cycling VO2max rose from 50.9 (2026-11-23) to 52.1 (2026-12-10) while your FTP was updated to 241 W on 2026-12-04. The upward trend matches the consistent tempo rides and interval session you’ve been doing.",
     "badge": "ok",
-    "badgeText": "Progressing"
+    "badgeText": "Progression"
   },
   {
-    "title": "Insight 5: Zone model looks plausible but threshold zone is very narrow",
-    "description": "With LTHR 178 bpm and max HR 197 bpm, your Z4 is only 169-173 bpm and Z3 is 160-169 bpm, which makes pacing feel jumpy. Power zones from FTP 241 W also sit well above most ride NP values of 142W to 183W, so use feel and talk-test on easy days and recheck zones after a rested test.",
-    "badge": "warn",
+    "title": "Insight 5: HR zones (Z1<140) and power zones (Z2 133–181 W) derived from LTHR 178 and FTP 241 W; consider a fresh lactate test if feels off",
+    "description": "Your current zones are based on a lactate threshold heart rate of 178 bpm and an FTP of 241 W (set 2026-12-04). If you notice a mismatch between perceived effort and zone prescriptions, a new ramp test or lab lactate profile would tighten the numbers.",
+    "badge": "ok",
     "badgeText": "Zone check"
   },
   {
-    "title": "Insight 6: Mostly easy with unplanned hard spikes, not clean 80/20",
-    "description": "Most rides averaged 127 bpm to 144 bpm, which is good easy volume, but max HR hit 182 bpm on Dec 1, 186 bpm on Dec 2, and 184 bpm on Dec 4. For a happier polarized feel, aim for about 80% of time truly easy and keep the hard 20% to one short intervals day per week instead of frequent spikes.",
+    "title": "Insight 6: Recent rides show ~70% time in Z1–Z2; add one more truly easy spin (<130 bpm) weekly to hit 80/20 balance",
+    "description": "Across the last seven rides, average heart rates sit mostly in the 138‑144 bpm range (zone 2), with only the 2026-12-08 spin (avg 127 bpm) qualifying as pure zone 1. Adding a 60‑minute recovery ride below 130 bpm each week will shift the ratio toward the classic 80/20 polarised model.",
     "badge": "warn",
-    "badgeText": "80/20 drift"
+    "badgeText": "Polarized"
   },
   {
-    "title": "Insight 7: Recovery stable, but sleep is often short",
-    "description": "HRV stayed 67-76 ms, RHR stayed 51-52 bpm, and Body Battery was 87-100 from Dec 6-10, which is reassuring. Sleep was only 6h 1m to 6h 46m on most nights except 8h 8m on Dec 7, and readiness swung 56-71, so protecting sleep will help you enjoy rides more than adding intensity.",
+    "title": "Insight 7: HRV fell from 74 to 62 ms and sleep dropped to 5 h 39 min on Dec 12; schedule an easy day or rest",
+    "description": "Your nightly HRV has trended downward (74→62 ms) and the 2026-12-12 sleep was only 5 h 39 min with a readiness of 60. Combined with near‑zero steps that day, it signals accumulated fatigue — a low‑intensity or rest day tomorrow will help reset.",
+    "badge": "warn",
+    "badgeText": "Recovery"
+  },
+  {
+    "title": "Insight 8: 10‑sec peaks hit 856 W (Dec 2) and 507 W (Dec 1); adding off‑bike plyometrics once a week can preserve that pop",
+    "description": "Your maximal 10‑second power reached 856 W during the interval session on 2026-12-02 and 507 W on 2026-12-01, showing good neuromuscular capacity. A short weekly plyometric routine (box jumps, sprint drills) will maintain reactive strength without adding riding fatigue.",
     "badge": "ok",
-    "badgeText": "Recovery ok"
+    "badgeText": "Strength"
   },
   {
-    "title": "Insight 8: Sprint power is strong sometimes, inconsistent other days",
-    "description": "Your 10s power peaked at 856W on the Dec 2 intervals ride and 507W on Dec 1, but was only 278W on Dec 6 and 276W on Dec 8. That suggests fresh legs unlock your snap, so try one playful set of 6-8 second sprints on a rested easy ride, fully recovered between efforts.",
+    "title": "Insight 9: To boost VO2max, try 4×5 min at 260 W (≈108% FTP) with 4 min recovery, once a week on a fresh day",
+    "description": "Your FTP of 241 W puts 108% at roughly 260 W. Performing four 5‑minute intervals at that power, separated by 4‑minute easy spins, targets the VO2max system directly and aligns with the upward VO2max trend you’re already seeing.",
     "badge": "ok",
-    "badgeText": "Sprint strength"
+    "badgeText": "VO2max"
   },
   {
-    "title": "Insight 9: One short VO2max session per week is enough",
-    "description": "VO2 max improved to 52.1 by Dec 10, and your Dec 2 session of 4 x 5:00 intervals already provided a good stimulus with max HR 186 bpm. Keep it joyful by doing just one session weekly, such as 4 x 3 minutes comfortably hard with full easy spins between, and keep other rides under 2h.",
-    "badge": "ok",
-    "badgeText": "VO2max boost"
-  },
-  {
-    "title": "Insight 10: FTP 241 W may be a touch optimistic",
-    "description": "Garmin set FTP at 241 W on Dec 4, the same day your best 20m power was 227W, 5m power was 249W, and 1h power was 176W. Since 95% of that 20m effort is about 216W, treat 241W as a guide not a target, and retest on a fresh, happy day rather than forcing numbers.",
+    "title": "Insight 10: Your 20‑min bests (227 W Dec 4, else ~170‑174 W) suggest FTP 241 W may be optimistic; consider a 20‑min test to confirm",
+    "description": "The highest 20‑minute average power you’ve recorded recently is 227 W on 2026-12-04, while other rides sit around 170‑174 W. An FTP that high would normally require a 20‑min effort near 229‑235 W, so a fresh 20‑minute all‑out test will verify whether 241 W is accurate or needs lowering.",
     "badge": "warn",
     "badgeText": "FTP check"
   }

@@ -1,15 +1,15 @@
 You are a cycling coach for a casual happiness rider, not a racer. The rider is a cyclist (outdoor road_biking), restarted after a break, never rides >3h, wants joyful improvement.
 
-Context: Today is 2026-12-12. Data window last 7-30 days. The rider is in Kolhapur, India, flat-rolling terrain.
+Context: Today is 2026-12-13. Data window last 7-30 days. The rider is in Kolhapur, India, flat-rolling terrain.
 
 Daily wellness last 7 days:
-2026-12-06: steps=1277 sleep=6h 10m (79 (FAIR)) hrv=72 rhr=51 bb=93 stress=18 readiness=56
 2026-12-07: steps=4848 sleep=8h 8m (95 (EXCELLENT)) hrv=74 rhr=51 bb=100 stress=31 readiness=70
 2026-12-08: steps=6809 sleep=6h 1m (77 (FAIR)) hrv=71 rhr=51 bb=88 stress=23 readiness=68
 2026-12-09: steps=9307 sleep=6h 46m (77 (FAIR)) hrv=67 rhr=52 bb=87 stress=35 readiness=58
-2026-12-10: steps=2054 sleep=6h 44m (80 (GOOD)) hrv=76 rhr=51 bb=94 stress=35 readiness=71
-2026-12-11: steps=None sleep=N/A (N/A) hrv=N/A rhr=N/A bb=N/A stress=N/A readiness=N/A
-2026-12-12: steps=None sleep=N/A (N/A) hrv=N/A rhr=N/A bb=N/A stress=N/A readiness=N/A
+2026-12-10: steps=4482 sleep=6h 44m (80 (GOOD)) hrv=76 rhr=51 bb=94 stress=38 readiness=71
+2026-12-11: steps=2469 sleep=8h 35m (82 (GOOD)) hrv=69 rhr=52 bb=92 stress=26 readiness=60
+2026-12-12: steps=43 sleep=5h 39m (70 (FAIR)) hrv=62 rhr=53 bb=99 stress=12 readiness=60
+2026-12-13: steps=None sleep=N/A (N/A) hrv=N/A rhr=N/A bb=N/A stress=N/A readiness=N/A
 
 Recent rides last 7:
 2026-11-29 Kolhapur Road Cycling 63.07km 2h 0m avgHR=143.0 maxHR=166.0 elev=265.0 cals=1102.0
