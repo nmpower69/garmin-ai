@@ -1,28 +1,23 @@
 {
-  "for_date": "2026-12-14",
+  "for_date": "2026-12-15",
   "verdict": "easy",
   "verdict_label": "Easy spin only — Recovery spin",
   "reasons": [
-    "Only 5h 39m sleep (2026-12-12)",
+    "Only 5h 50m sleep (2026-12-13)",
     "One yellow flag: keep it conversational"
   ],
   "context": {
-    "rides_7d": 2,
-    "km_7d": 82.5,
-    "acwr": 0.52,
+    "rides_7d": 3,
+    "km_7d": 162.6,
+    "acwr": 1.02,
     "avg_gap_days": 2.1,
-    "days_since_ride": 3,
+    "days_since_ride": 1,
     "days_since_hard": 99,
     "today": "rest",
     "flags": [
-      "Only 5h 39m sleep (2026-12-12)"
+      "Only 5h 50m sleep (2026-12-13)"
     ],
     "last10": [
-      {
-        "date": "2026-11-21",
-        "km": 51.81,
-        "avg_hr": 133.0
-      },
       {
         "date": "2026-11-24",
         "km": 52.65,
@@ -67,13 +62,18 @@
         "date": "2026-12-10",
         "km": 51.02,
         "avg_hr": 138.0
+      },
+      {
+        "date": "2026-12-13",
+        "km": 80.05,
+        "avg_hr": 147.0
       }
     ]
   },
   "ride": {
     "title": "Recovery spin",
-    "distance": "17 km (≈46 min)",
-    "duration_h": 0.77,
+    "distance": "18 km (≈49 min)",
+    "duration_h": 0.82,
     "warmup": "First 10 min dead easy, cadence 85–95",
     "main": "Entirely Z1 (<140 bpm), conversational — you should be able to hum",
     "variation": "6 × 1-min fast pedals (100+ rpm, stays Z1) with 4-min easy between — leg speed, zero load",
@@ -102,18 +102,19 @@
     "notes": [
       "Anchored to your 5:30 AM alarm: 8.0 h ⇒ lights out 9:30 PM",
       "Your recent usual is 11:07 PM — move 15 min earlier every 2 nights",
+      "You're running a small sleep debt — tonight matters more than usual",
       "Screens off 30 min before bed; cool, dark room"
     ]
   },
   "weather": {
-    "temp_c": 20.2,
-    "humidity": 72,
+    "temp_c": 20.9,
+    "humidity": 60,
     "rain_pct": 0,
-    "wind_kmh": 4.9
+    "wind_kmh": 5.5
   },
   "wx_notes": [],
   "wake": "5:30 AM",
   "ride_start": "6:20 AM",
-  "generated_at": "2026-12-12T19:54:57.488194+00:00",
+  "generated_at": "2026-12-13T19:20:22.127408+00:00",
   "model": "rules-v1"
 }
