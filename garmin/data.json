@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T00:48:36.050335+05:30",
+  "generated_at": "2026-12-15T02:48:15.799238+05:30",
   "date_range": [
     "2026-07-01",
-    "2026-12-14"
+    "2026-12-15"
   ],
   "profile": {
     "vo2max": {
@@ -6121,9 +6121,9 @@
     },
     "2026-12-13": {
       "date": "2026-12-13",
-      "steps": 118,
-      "calories": 2164,
-      "distance_km": 80.15,
+      "steps": 3901,
+      "calories": 3518,
+      "distance_km": 83.27,
       "sleep_hours": "5h 50m",
       "sleep_score": "68 (FAIR)",
       "sleep_deep": "1h 38m",
@@ -6133,7 +6133,7 @@
       "hrv": 62,
       "resting_hr": 54,
       "body_battery": 73,
-      "stress": 19,
+      "stress": 43,
       "training_readiness": 61,
       "vo2max_cycling": 52.1,
       "vo2max_running": 52.1,
@@ -6158,6 +6158,43 @@
     },
     "2026-12-14": {
       "date": "2026-12-14",
+      "steps": 2567,
+      "calories": 1456,
+      "distance_km": 2.11,
+      "sleep_hours": "7h 51m",
+      "sleep_score": "82 (GOOD)",
+      "sleep_deep": "1h 16m",
+      "sleep_light": "5h 44m",
+      "sleep_rem": "51m",
+      "sleep_awake": "10m",
+      "hrv": 65,
+      "resting_hr": 55,
+      "body_battery": 71,
+      "stress": 30,
+      "training_readiness": 36,
+      "vo2max_cycling": null,
+      "vo2max_running": null,
+      "moderate_minutes": 0,
+      "vigorous_minutes": 0,
+      "_sync_ok": true,
+      "_raw": {
+        "sleep": {
+          "dailySleepDTO": {
+            "sleepStartTimestampLocal": 1797207540000,
+            "sleepStartTimestampGMT": 1797187740000,
+            "sleepEndTimestampLocal": 1797236400000,
+            "sleepEndTimestampGMT": 1797216600000,
+            "sleepTimeSeconds": 28260,
+            "deepSleepSeconds": 4560,
+            "lightSleepSeconds": 20640,
+            "remSleepSeconds": 3060,
+            "awakeSleepSeconds": 600
+          }
+        }
+      }
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
       "steps": null,
       "calories": "N/A",
       "distance_km": "N/A",
