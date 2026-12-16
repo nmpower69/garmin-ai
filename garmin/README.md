@@ -1,4 +1,4 @@
-# Garmin data — last sync 2026-12-15 02:48 IST
+# Garmin data — last sync 2026-12-16 06:05 IST
 
 This folder is read-only from Garmin. It updates when you run `py sync_garmin.py`.
 
@@ -6,9 +6,9 @@ This folder is read-only from Garmin. It updates when you run `py sync_garmin.py
 - `daily/YYYY-MM-DD.md` — one wellness note per day (sleep, HRV, RHR, body battery, stress, training readiness, steps)
 - `activities/YYYY-MM-DD-<id>-<sport>.md` — one note per workout
 
-## Quick stats: 2026-07-01 to 2026-12-15
+## Quick stats: 2026-07-01 to 2026-12-16
 
-- Days: 168
+- Days: 169
 - Activities: 64
 
 ## How to use
