@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-16T00:35:22+00:00",
+  "computed_at": "2026-12-16T15:30:31+00:00",
   "ftp": 241,
   "ftp_status": "Garmin FTP, set 2026-12-04T08:27:15.0",
   "curves": {
@@ -813,6 +813,20 @@
       "avgPower": 146.0,
       "normalizedPower": 166.0,
       "maxPower": 418,
+      "npSource": "garmin"
+    },
+    "25409790046": {
+      "date": "2026-12-16",
+      "v": 2,
+      "10s": 537,
+      "30s": 422,
+      "60s": 327,
+      "300s": 229,
+      "1200s": 174,
+      "3600s": 153,
+      "avgPower": 145.0,
+      "normalizedPower": 187.0,
+      "maxPower": 589,
       "npSource": "garmin"
     }
   },

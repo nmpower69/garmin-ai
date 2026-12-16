@@ -1,4 +1,4 @@
-# Garmin data — last sync 2026-12-16 06:05 IST
+# Garmin data — last sync 2026-12-16 21:00 IST
 
 This folder is read-only from Garmin. It updates when you run `py sync_garmin.py`.
 
@@ -9,7 +9,7 @@ This folder is read-only from Garmin. It updates when you run `py sync_garmin.py
 ## Quick stats: 2026-07-01 to 2026-12-16
 
 - Days: 169
-- Activities: 64
+- Activities: 65
 
 ## How to use
 
