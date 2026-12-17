@@ -1,5 +1,5 @@
 {
-  "for_date": "2026-12-17",
+  "for_date": "2026-12-18",
   "verdict": "rest",
   "verdict_label": "Rest day",
   "reasons": [
@@ -7,13 +7,13 @@
     "Only 5h 34m sleep (2026-12-16)"
   ],
   "context": {
-    "rides_7d": 3,
-    "km_7d": 181.5,
-    "acwr": 1.18,
+    "rides_7d": 2,
+    "km_7d": 130.5,
+    "acwr": 0.78,
     "avg_gap_days": 2.2,
-    "days_since_ride": 0,
+    "days_since_ride": 1,
     "days_since_hard": 99,
-    "today": "50 km, avg HR 141",
+    "today": "rest",
     "flags": [
       "Readiness 51 (<55) on 2026-12-16",
       "Only 5h 34m sleep (2026-12-16)"
@@ -88,25 +88,25 @@
     ]
   },
   "sleep": {
-    "usual_bedtime": "11:26 PM",
+    "usual_bedtime": "11:17 PM",
     "tonight": "9:30 PM",
     "target": "8.0 h",
     "notes": [
       "Anchored to your 5:30 AM alarm: 8.0 h ⇒ lights out 9:30 PM",
-      "Your recent usual is 11:26 PM — move 15 min earlier every 2 nights",
+      "Your recent usual is 11:17 PM — move 15 min earlier every 2 nights",
       "You're running a small sleep debt — tonight matters more than usual",
       "Screens off 30 min before bed; cool, dark room"
     ]
   },
   "weather": {
-    "temp_c": 21.3,
-    "humidity": 79,
+    "temp_c": 21.4,
+    "humidity": 60,
     "rain_pct": 0,
-    "wind_kmh": 4.7
+    "wind_kmh": 2.9
   },
   "wx_notes": [],
   "wake": "5:30 AM",
   "ride_start": "6:20 AM",
-  "generated_at": "2026-12-16T15:32:10.499297+00:00",
+  "generated_at": "2026-12-17T11:10:37.794335+00:00",
   "model": "rules-v1"
 }
