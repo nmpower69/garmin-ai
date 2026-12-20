@@ -1,33 +1,33 @@
-# AI Cycling Insights — 2026-12-19  (via nvidia/nemotron-3-ultra-550b-a55b:free)
+# AI Cycling Insights — 2026-12-20  (via nvidia/nemotron-3.5-super-vl:free)
 
-_Model: `nvidia/nemotron-3-ultra-550b-a55b:free` via OpenRouter — auto-generated after daily Garmin sync._
+_Model: `nvidia/nemotron-3.5-super-vl:free` via OpenRouter — auto-generated after daily Garmin sync._
 
-### Insight 1: Dec 4 ride breached easy ceiling by ~4 bpm
-Your Dec 4 ride averaged 144 bpm, 4 beats above your Z1 ceiling of 140 bpm. Keeping easy rides truly easy helps recovery and aerobic base.
+### Insight 1: Dec 18 ride breached easy ceiling by ~8 bpm
+Your Dec 18 ride averaged 148 bpm while your easy (Z1) ceiling is under 140 bpm, and max hit 172 bpm. That puts an “easy” ride squarely in tempo territory, which can stack fatigue without adding joy. Try keeping relaxed rides under 140 bpm on average so they stay truly easy.
 
-### Insight 2: Dec 13 long ride vertical load moderate at 4.5 m/km
-The 80 km ride on Dec 13 had 359 m elevation (4.5 m/km), which is reasonable for flat-rolling terrain. No excessive climbing stress, but monitor fatigue on subsequent days.
+### Insight 2: Dec 04 long ride carried high vertical load
+The Dec 04 ride covered 50 km with 525 m of elevation, the most climbing in the window. Even on flat-rolling Kolhapur roads, that much vertical load adds leg fatigue quickly. Consider spreading climbing across the week or choosing flatter loops for recovery rides.
 
-### Insight 3: Three rides in six days (Dec 13–18) flags recovery risk
-You rode on Dec 13, 16, and 18 — three sessions in six days. With readiness scores dipping to 33–50, consider inserting a rest day or very easy spin after big efforts.
+### Insight 3: December ride cluster flags recovery sequencing risk
+You’ve done 7 rides since Dec 4, including 80 km on Dec 13 and 70 km on Dec 18, roughly every two days. Wellness shows sleep dropped below 6 hours mid-week and readiness fell to 33 on Dec 17. Insert an easy spin or full rest day between longer efforts to keep riding joyful.
 
-### Insight 4: Cycling progression — VO2max up 2.4 points since Nov 29
-Cycling VO2max rose from 50.0 to 52.4 over three weeks, and 1‑hour power held 176 W on Dec 18. Consistent volume is paying off; keep the enjoyable rhythm.
+### Insight 4: Cycling progression — endurance and VO2 max trending up
+Your cycling VO2 max rose from 50.0 on Nov 29 to 52.4 by Dec 18, and your longest ride grew to 80 km on Dec 13. That’s steady, joyful improvement without any racing pressure. Keep adding distance gradually rather than intensity.
 
-### Insight 5: Zone model check — LTHR 178 bpm vs max 197 bpm (90%)
-Your HR zones use LTHR 178 bpm (90% of max 197), which is high; a lactate threshold test or 30‑min TT could confirm if zones still fit. Power zones from FTP 241 W seem plausible but 20‑min power (189 W) suggests FTP may be lower.
+### Insight 5: Zone model check — HR and power zones may be out of sync
+Garmin sets your easy HR ceiling under 140 bpm, yet several rides averaged 141–148 bpm while power stayed in Z2. Your observed max HR is 184 bpm, below the Garmin max of 197 bpm, so the zones may not match your current body. Use the talk test and how you feel as the primary guide.
 
-### Insight 6: Polarized 80/20 — most ride time sits in Z2 (moderate)
-Average HR on six of seven recent rides fell in Z2 (140–160 bpm), meaning limited true easy (Z1) and hard (Z4+) time. For polarized benefits, aim for 80% of ride time below 140 bpm and 20% above 169 bpm.
+### Insight 6: Polarized 80/20 — most rides sit in the moderate middle
+Of the last 7 rides, only Dec 8 was clearly easy (avg HR 127 bpm). The rest averaged 140–148 bpm, which is Z2/tempo rather than truly easy. For happiness and longevity, aim for about 80% of riding time very easy and save the harder 20% for deliberate efforts.
 
-### Insight 7: Recovery signs — readiness dropped to 33 on Dec 17
-Readiness hit 33 on Dec 17 after short sleep (4h57m) and HRV 63. Combined with back‑to‑back rides, this signals accumulated fatigue. Prioritize 7+ h sleep and a full rest day this week.
+### Insight 7: Recovery warning — sleep and readiness dipped mid-week
+Sleep fell to 4 h 57 m on Dec 17 with readiness at 33, and steps dropped to just 708. Readiness has stayed under 55 since Dec 14, suggesting your body is asking for lighter days. Prioritize sleep and treat the next few days as recovery before the next longer ride.
 
-### Insight 8: Strength — no maximal/reactive work logged
-No strength sessions appear in the data. Adding 1–2 weekly sessions of heavy squats, lunges, or plyometrics can boost sprint power and injury resilience without stealing ride joy.
+### Insight 8: Strength — your sprint shows maximal power potential
+You’ve hit peak powers of 656 W (Dec 10), 597 W (Dec 6), and 589 W (Dec 16), showing strong short-burst capacity. A little off-bike leg and core strength can make those efforts feel smoother and protect your joints. Keep it playful and short, not a gym grind.
 
-### Insight 9: VO2max booster — try 4×5 min at 110% FTP (≈265 W) with 5 min easy
-Your VO2max is climbing; a fun, structured interval set like 4×5 min at ~265 W (110% of 241 W FTP) once a week can push it higher. Keep it playful — do it on a favorite loop.
+### Insight 9: VO2 max activity suggestion — add short, joyful efforts
+VO2 max has held at 52.4 since Dec 16 after climbing from 50.0, so it may be ready for a small nudge. On Kolhapur’s flat-rolling roads, try one weekly session of 3 to 4 × 3-minute stronger efforts with easy spinning between. Keep total ride time under 3 hours and stop while it still feels fun.
 
-### Insight 10: FTP suggestion — re‑test; 20‑min power (189 W) hints FTP closer to 180–190 W
-Your current FTP 241 W seems high versus recent 20‑min best of 189 W (Dec 18) and 1‑hr power of 176 W. A fresh 20‑min test or ramp test will align zones and make training feel right.
+### Insight 10: FTP suggestion — 241 W may be higher than recent sustainable power
+Your best 20-minute power in the window is 189 W (Dec 18), well under the 241 W FTP on file. For a casual rider, FTP is a reference, not a target. Base easy rides on feel and Z2 power (133–181 W) rather than chasing a number.
