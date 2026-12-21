@@ -1,5 +1,5 @@
 {
-  "for_date": "2026-12-21",
+  "for_date": "2026-12-22",
   "verdict": "easy",
   "verdict_label": "Easy spin only — Recovery spin",
   "reasons": [
@@ -11,7 +11,7 @@
     "km_7d": 120.5,
     "acwr": 0.69,
     "avg_gap_days": 2.1,
-    "days_since_ride": 2,
+    "days_since_ride": 3,
     "days_since_hard": 99,
     "today": "rest",
     "flags": [
@@ -96,25 +96,24 @@
     ]
   },
   "sleep": {
-    "usual_bedtime": "11:46 PM",
+    "usual_bedtime": "11:26 PM",
     "tonight": "9:30 PM",
     "target": "8.0 h",
     "notes": [
       "Anchored to your 5:30 AM alarm: 8.0 h ⇒ lights out 9:30 PM",
-      "Your recent usual is 11:46 PM — move 15 min earlier every 2 nights",
-      "You're running a small sleep debt — tonight matters more than usual",
+      "Your recent usual is 11:26 PM — move 15 min earlier every 2 nights",
       "Screens off 30 min before bed; cool, dark room"
     ]
   },
   "weather": {
-    "temp_c": 21.7,
-    "humidity": 46,
+    "temp_c": 19.8,
+    "humidity": 41,
     "rain_pct": 0,
-    "wind_kmh": 6.1
+    "wind_kmh": 5.8
   },
   "wx_notes": [],
   "wake": "5:30 AM",
   "ride_start": "6:20 AM",
-  "generated_at": "2026-12-20T10:17:29.011419+00:00",
+  "generated_at": "2026-12-21T12:09:07.915014+00:00",
   "model": "rules-v1"
 }

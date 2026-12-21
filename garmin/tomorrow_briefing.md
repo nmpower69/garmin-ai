@@ -1,12 +1,12 @@
-# Tomorrow's briefing — 2026-12-21 (Easy spin only — Recovery spin)
+# Tomorrow's briefing — 2026-12-22 (Easy spin only — Recovery spin)
 
 ## Verdict
 - Readiness 50 (<55) on 2026-12-18
 - One yellow flag: keep it conversational
 
-_Last 7d: 2 rides, 120.5 km · avg gap 2.1d · 2d since ride, 99d since hard · today: rest_
+_Last 7d: 2 rides, 120.5 km · avg gap 2.1d · 3d since ride, 99d since hard · today: rest_
 
-_Kolhapur ride hours (5–9 AM): 21.7C, 46% RH, rain 0%, wind 6.1 km/h_
+_Kolhapur ride hours (5–9 AM): 19.8C, 41% RH, rain 0%, wind 5.8 km/h_
 
 ## Ride plan
 - **Recovery spin** — 19 km (≈52 min)
@@ -28,10 +28,9 @@ _Kolhapur ride hours (5–9 AM): 21.7C, 46% RH, rain 0%, wind 6.1 km/h_
 - 500 ml water with 1 Reload within the hour
 
 ## Sleep tonight
-- Lights out: **9:30 PM** (usual 11:46 PM) — target **8.0 h**
+- Lights out: **9:30 PM** (usual 11:26 PM) — target **8.0 h**
 - Anchored to your 5:30 AM alarm: 8.0 h ⇒ lights out 9:30 PM
-- Your recent usual is 11:46 PM — move 15 min earlier every 2 nights
-- You're running a small sleep debt — tonight matters more than usual
+- Your recent usual is 11:26 PM — move 15 min earlier every 2 nights
 - Screens off 30 min before bed; cool, dark room
 
-_Generated 2026-12-20T10:17:29.011419+00:00 by rules-v1_
+_Generated 2026-12-21T12:09:07.915014+00:00 by rules-v1_

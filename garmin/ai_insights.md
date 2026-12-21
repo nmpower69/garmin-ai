@@ -1,6 +1,8 @@
-# AI Cycling Insights — 2026-12-20  (via nvidia/nemotron-3.5-super-vl:free)
+# AI Cycling Insights — showing last successful set
 
-_Model: `nvidia/nemotron-3.5-super-vl:free` via OpenRouter — auto-generated after daily Garmin sync._
+_AI generation failed 2026-12-21T12:09:07.734043: All models failed. Last: prime-intellect/intellect-4:free: 429 {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"PrimeIntellect","is_byok":false,"provider_error_code":"rate_limited","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry shortly, add your own provider key to use your own limits (https://openrouter_
+
+The insights below are from the previous successful run. Garmin data in `garmin/data.json` is still fresh.
 
 ### Insight 1: Dec 18 ride breached easy ceiling by ~8 bpm
 Your Dec 18 ride averaged 148 bpm while your easy (Z1) ceiling is under 140 bpm, and max hit 172 bpm. That puts an “easy” ride squarely in tempo territory, which can stack fatigue without adding joy. Try keeping relaxed rides under 140 bpm on average so they stay truly easy.
