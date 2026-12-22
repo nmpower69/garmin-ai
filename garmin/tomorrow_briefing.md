@@ -1,15 +1,14 @@
-# Tomorrow's briefing — 2026-12-22 (Easy spin only — Recovery spin)
+# Tomorrow's briefing — 2026-12-23 (Easy spin only — Recovery spin)
 
 ## Verdict
-- Readiness 50 (<55) on 2026-12-18
-- One yellow flag: keep it conversational
+- Today was an easy 50 km — a recovery spin keeps legs turning over
 
-_Last 7d: 2 rides, 120.5 km · avg gap 2.1d · 3d since ride, 99d since hard · today: rest_
+_Last 7d: 3 rides, 170.6 km · avg gap 2.3d · 0d since ride, 99d since hard · today: 50 km, avg HR 139_
 
-_Kolhapur ride hours (5–9 AM): 19.8C, 41% RH, rain 0%, wind 5.8 km/h_
+_Kolhapur ride hours (5–9 AM): 20.7C, 47% RH, rain 0%, wind 5.7 km/h_
 
 ## Ride plan
-- **Recovery spin** — 19 km (≈52 min)
+- **Recovery spin** — 18 km (≈49 min)
 - Warmup: First 10 min dead easy, cadence 85–95
 - Main: Entirely Z1 (<140 bpm), conversational — you should be able to hum
 - Twist: 6 × 1-min fast pedals (100+ rpm, stays Z1) with 4-min easy between — leg speed, zero load
@@ -28,9 +27,10 @@ _Kolhapur ride hours (5–9 AM): 19.8C, 41% RH, rain 0%, wind 5.8 km/h_
 - 500 ml water with 1 Reload within the hour
 
 ## Sleep tonight
-- Lights out: **9:30 PM** (usual 11:26 PM) — target **8.0 h**
+- Lights out: **9:30 PM** (usual 11:46 PM) — target **8.0 h**
 - Anchored to your 5:30 AM alarm: 8.0 h ⇒ lights out 9:30 PM
-- Your recent usual is 11:26 PM — move 15 min earlier every 2 nights
+- Your recent usual is 11:46 PM — move 15 min earlier every 2 nights
+- You're running a small sleep debt — tonight matters more than usual
 - Screens off 30 min before bed; cool, dark room
 
-_Generated 2026-12-21T12:09:07.915014+00:00 by rules-v1_
+_Generated 2026-12-22T11:52:52.241770+00:00 by rules-v1_

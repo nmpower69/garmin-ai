@@ -1,28 +1,20 @@
 {
-  "for_date": "2026-12-22",
+  "for_date": "2026-12-23",
   "verdict": "easy",
   "verdict_label": "Easy spin only — Recovery spin",
   "reasons": [
-    "Readiness 50 (<55) on 2026-12-18",
-    "One yellow flag: keep it conversational"
+    "Today was an easy 50 km — a recovery spin keeps legs turning over"
   ],
   "context": {
-    "rides_7d": 2,
-    "km_7d": 120.5,
-    "acwr": 0.69,
-    "avg_gap_days": 2.1,
-    "days_since_ride": 3,
+    "rides_7d": 3,
+    "km_7d": 170.6,
+    "acwr": 1.08,
+    "avg_gap_days": 2.3,
+    "days_since_ride": 0,
     "days_since_hard": 99,
-    "today": "rest",
-    "flags": [
-      "Readiness 50 (<55) on 2026-12-18"
-    ],
+    "today": "50 km, avg HR 139",
+    "flags": [],
     "last10": [
-      {
-        "date": "2026-11-29",
-        "km": 63.07,
-        "avg_hr": 143.0
-      },
       {
         "date": "2026-12-01",
         "km": 44.66,
@@ -67,13 +59,18 @@
         "date": "2026-12-18",
         "km": 70.07,
         "avg_hr": 148.0
+      },
+      {
+        "date": "2026-12-22",
+        "km": 50.06,
+        "avg_hr": 139.0
       }
     ]
   },
   "ride": {
     "title": "Recovery spin",
-    "distance": "19 km (≈52 min)",
-    "duration_h": 0.86,
+    "distance": "18 km (≈49 min)",
+    "duration_h": 0.82,
     "warmup": "First 10 min dead easy, cadence 85–95",
     "main": "Entirely Z1 (<140 bpm), conversational — you should be able to hum",
     "variation": "6 × 1-min fast pedals (100+ rpm, stays Z1) with 4-min easy between — leg speed, zero load",
@@ -96,24 +93,25 @@
     ]
   },
   "sleep": {
-    "usual_bedtime": "11:26 PM",
+    "usual_bedtime": "11:46 PM",
     "tonight": "9:30 PM",
     "target": "8.0 h",
     "notes": [
       "Anchored to your 5:30 AM alarm: 8.0 h ⇒ lights out 9:30 PM",
-      "Your recent usual is 11:26 PM — move 15 min earlier every 2 nights",
+      "Your recent usual is 11:46 PM — move 15 min earlier every 2 nights",
+      "You're running a small sleep debt — tonight matters more than usual",
       "Screens off 30 min before bed; cool, dark room"
     ]
   },
   "weather": {
-    "temp_c": 19.8,
-    "humidity": 41,
+    "temp_c": 20.7,
+    "humidity": 47,
     "rain_pct": 0,
-    "wind_kmh": 5.8
+    "wind_kmh": 5.7
   },
   "wx_notes": [],
   "wake": "5:30 AM",
   "ride_start": "6:20 AM",
-  "generated_at": "2026-12-21T12:09:07.915014+00:00",
+  "generated_at": "2026-12-22T11:52:52.241770+00:00",
   "model": "rules-v1"
 }
