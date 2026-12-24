@@ -1,6 +1,8 @@
-# AI Cycling Insights — 2026-12-23  (via nvidia/nemotron-3-ultra-550b-a55b:free)
+# AI Cycling Insights — showing last successful set
 
-_Model: `nvidia/nemotron-3-ultra-550b-a55b:free` via OpenRouter — auto-generated after daily Garmin sync._
+_AI generation failed 2026-12-24T11:49:10.318008: All models failed. Last: prime-intellect/intellect-4:free: 429 {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"PrimeIntellect","is_byok":false,"provider_error_code":"rate_limited","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry shortly, add your own provider key to use your own limits (https://openrouter_
+
+The insights below are from the previous successful run. Garmin data in `garmin/data.json` is still fresh.
 
 ### Insight 1: Dec 16 ride NP 187W (78% FTP) – easy day drifted hard
 Your Dec 16 ride averaged 187W normalized power, which is 78% of your 241W FTP – creeping into tempo territory for a supposed easy spin. Keep easy days truly easy (NP <70% FTP) to absorb the harder efforts and stay fresh for joy.
