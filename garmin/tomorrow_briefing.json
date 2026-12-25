@@ -1,24 +1,22 @@
 {
-  "for_date": "2026-12-25",
+  "for_date": "2026-12-26",
   "verdict": "rest",
   "verdict_label": "Rest day",
   "reasons": [
     "Readiness 50 (<55) on 2026-12-24",
-    "Only 5h 38m sleep (2026-12-24)",
-    "Today's ride was big (60 km, avg HR 98) — body needs absorption time"
+    "Only 5h 38m sleep (2026-12-24)"
   ],
   "context": {
-    "rides_7d": 3,
-    "km_7d": 180.2,
-    "acwr": 1.17,
+    "rides_7d": 2,
+    "km_7d": 110.1,
+    "acwr": 0.62,
     "avg_gap_days": 2.4,
-    "days_since_ride": 0,
+    "days_since_ride": 1,
     "days_since_hard": 99,
-    "today": "60 km, avg HR 98",
+    "today": "rest",
     "flags": [
       "Readiness 50 (<55) on 2026-12-24",
-      "Only 5h 38m sleep (2026-12-24)",
-      "Today's ride was big (60 km, avg HR 98) — body needs absorption time"
+      "Only 5h 38m sleep (2026-12-24)"
     ],
     "last10": [
       {
@@ -101,14 +99,14 @@
     ]
   },
   "weather": {
-    "temp_c": 21.5,
+    "temp_c": 21.7,
     "humidity": 57,
     "rain_pct": 0,
-    "wind_kmh": 6.5
+    "wind_kmh": 5.5
   },
   "wx_notes": [],
   "wake": "5:30 AM",
   "ride_start": "6:20 AM",
-  "generated_at": "2026-12-24T11:49:10.538966+00:00",
+  "generated_at": "2026-12-25T11:44:11.010132+00:00",
   "model": "rules-v1"
 }
