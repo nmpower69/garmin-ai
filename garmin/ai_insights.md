@@ -1,35 +1,33 @@
-# AI Cycling Insights — showing last successful set
+# AI Cycling Insights — 2026-12-26  (via openrouter/free)
 
-_AI generation failed 2026-12-25T11:44:10.804238: All models failed. Last: prime-intellect/intellect-4:free: 429 {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"PrimeIntellect","is_byok":false,"provider_error_code":"rate_limited","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry shortly, add your own provider key to use your own limits (https://openrouter_
+_Model: `openrouter/free` via OpenRouter — auto-generated after daily Garmin sync._
 
-The insights below are from the previous successful run. Garmin data in `garmin/data.json` is still fresh.
+### Easy rides often exceed the low‑intensity ceiling
+Your rides on 12‑08 (avg HR 127, max 154) and 12‑10 (avg HR 138, max 162) spent most of the time in Z2‑Z4, even though a true easy ride should stay below 140 bpm. Consider adding a dedicated 45‑minute ride at ≤130 bpm to rebuild a solid aerobic base and keep the effort joyful.
 
-### Insight 1: Dec 16 ride NP 187W (78% FTP) – easy day drifted hard
-Your Dec 16 ride averaged 187W normalized power, which is 78% of your 241W FTP – creeping into tempo territory for a supposed easy spin. Keep easy days truly easy (NP <70% FTP) to absorb the harder efforts and stay fresh for joy.
+### Long rides carry moderate vertical load
+The 12‑13 ride of 80.05 km with 359 m elevation and a 2 h 32 min duration placed a noticeable climb load on a casual rider; while not extreme, it may be taxing after a rest day. Keep future long rides under 2 h with ≤250 m gain or break them into two easier segments.
 
-### Insight 2: Dec 13 long ride 80km, 359m elevation – moderate vertical load
-The longest recent ride (80km, 2h32m) had only 359m of climbing, about 4.5m per km – gentle for Kolhapur's rolling terrain. That's a nice endurance stimulus without excessive leg fatigue; repeat similar routes for happy base miles.
+### Recent ride streak creates recovery risk
+From 12‑08 through 12‑24 you logged seven rides in 17 days, including three consecutive sessions (12‑16, 12‑18, 12‑22). Such high frequency can blunt recovery, especially with sub‑8 h sleep on 12‑20 and 12‑24. Schedule at least one full rest or easy‑spin day after any two hard rides to protect readiness.
 
-### Insight 3: Dec 6–13 four rides in eight days – density a bit high
-You rode Dec 6, 8, 10, and 13 – four sessions in eight days with two over 2h. That clustering likely contributed to the readiness crash on Dec 19–20. Space rides with at least one full rest day between longer efforts.
+### Sleep and stress undermine readiness
+On 12‑20 you recorded only 3 h 1 m sleep and a readiness score of 1, while stress was 44; similarly 12‑24 had 5 h 38 m sleep and readiness 50 with stress 40. Prioritizing 7‑8 h sleep and lowering stress (e.g., gentle evening rides) will lift readiness and make rides feel more rewarding.
 
-### Insight 4: VO2max cycling rose 51.6→52.7 in three weeks – steady progress
-Garmin shows your cycling VO2max climbing from 51.6 (Dec 1) to 52.7 (Dec 22) – a solid 1.1-point gain. Consistency is paying off; keep the current mix of easy volume and occasional intensity to let it grow naturally.
+### Heart‑rate zones may not match power zones
+Your FTP is 241 W, corresponding to Z2 133‑181 W, yet several rides (e.g., 12‑18 avg HR 148, max 172) spent time in Z4‑Z5, indicating HR zones might be set too high. Re‑test HR zones using a recent 8‑minute effort to align them with your actual power output.
 
-### Insight 5: HR zones (LTHR 178) vs power zones (FTP 241) – possible mismatch
-Your best 20‑minute power across recent rides is only 189W (Dec 18), yet FTP is set at 241W. That gap suggests either the FTP is outdated or the LTHR‑based HR zones don't align with current power. A quick 20‑min test would harmonize both.
+### Aim for polarized 80/20 training
+Out of the last seven rides, five were moderate‑to‑hard (avg HR >140) while only one easy spin on 12‑21. Allocating roughly 80 % of weekly mileage to easy rides (<130 bpm) and 20 % to harder efforts will sustain enjoyment and improve aerobic capacity.
 
-### Insight 6: Most rides sit in Z2 (avg HR 127–148), but Dec 16/18 NP >75% FTP – polarize more
-Seven rides show average heart rates mostly in your Z2 (140–160 bpm), yet two rides pushed NP above 75% FTP. Aim for ~80% of weekly time below 70% FTP and ~20% above 90% FTP – swap one moderate ride for a true recovery spin or a focused interval set.
+### Showcasing maximal reactive power
+Your highest 10‑second power hit 656 W on the 12‑10 ride, well above the Z6 range (289‑362 W) and demonstrating strong sprint capacity. Adding a few short 10‑second efforts each week can keep your reactive power sharp without overtaxing the body.
 
-### Insight 7: Readiness crashed to 1 on Dec 20 after 3h sleep – honor the red flags
-Sleep of 3h 1m on Dec 20 tanked readiness to 1 and HRV to 62; stress was 44 the day before. When readiness drops below 10, treat it as a mandatory easy day or rest – pushing through erodes the joy and adaptation you're after.
+### Boost VO2 max with interval work
+VO2 max has risen from 51.6 on 12‑01 to 52.7 on 12‑22, a modest gain. Incorporating two weekly 5‑minute VO2‑max intervals (e.g., 5 × 3 min at >Z5) can accelerate further improvements while keeping rides fun.
 
-### Insight 8: Sprint power strong (10s 537W Dec 16) – keep fun sprints for neuromuscular spark
-Your 10‑second peak of 537W (Dec 16) and 30‑second 422W show great top‑end snap. Throw in 3–4 playful 10‑second sprints every week or two – they're low stress, high smile, and preserve fast‑twitch responsiveness.
+### FTP may be under‑estimated
+Recent normalized power values reached 187 W on 12‑18 and 181 W on 12‑22, suggesting your FTP of 241 W could be conservative. A simple 20‑minute power test in the next two weeks could reveal a higher FTP and adjust your training zones.
 
-### Insight 9: For VO2max gains, add 1× weekly 4×4min at 260–290W (108–120% FTP) with full recovery
-VO2max is rising nicely; a dedicated session of four 4‑minute intervals at 260–290W (just above your current FTP) with 4‑minute easy spins between will nudge it further. Do this on a fresh day, keep it playful, and stop if legs feel flat.
-
-### Insight 10: FTP 241W set Dec 4; best 20m power 189W suggests overestimate – retest or lower to ~180W
-Your highest 20‑minute average power in the last three weeks is 189W (Dec 18), which typically corresponds to an FTP around 180W (95% of 20‑min power). The current 241W FTP inflates training zones; retest with a 20‑min effort or temporarily drop FTP to 180W for accurate prescription.
+### Schedule joyful easy rides
+A relaxed 30‑km easy spin on a flat route, such as a Sunday morning ride with friends, can boost mood and adherence. Keep the effort below 120 bpm and enjoy the scenery of Kolhapur’s countryside.
