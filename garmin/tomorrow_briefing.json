@@ -1,5 +1,5 @@
 {
-  "for_date": "2026-12-27",
+  "for_date": "2026-12-28",
   "verdict": "rest",
   "verdict_label": "Rest day",
   "reasons": [
@@ -9,9 +9,9 @@
   "context": {
     "rides_7d": 2,
     "km_7d": 110.1,
-    "acwr": 0.62,
+    "acwr": 0.7,
     "avg_gap_days": 2.4,
-    "days_since_ride": 2,
+    "days_since_ride": 3,
     "days_since_hard": 99,
     "today": "rest",
     "flags": [
@@ -89,24 +89,23 @@
   },
   "sleep": {
     "usual_bedtime": "11:57 PM",
-    "tonight": "9:30 PM",
-    "target": "8.0 h",
+    "tonight": "10:00 PM",
+    "target": "7.5 h",
     "notes": [
-      "Anchored to your 5:30 AM alarm: 8.0 h ⇒ lights out 9:30 PM",
+      "Anchored to your 5:30 AM alarm: 7.5 h ⇒ lights out 10:00 PM",
       "Your recent usual is 11:57 PM — move 15 min earlier every 2 nights",
-      "You're running a small sleep debt — tonight matters more than usual",
       "Screens off 30 min before bed; cool, dark room"
     ]
   },
   "weather": {
-    "temp_c": 23.5,
-    "humidity": 48,
+    "temp_c": 22.7,
+    "humidity": 55,
     "rain_pct": 0,
-    "wind_kmh": 7.2
+    "wind_kmh": 5.7
   },
   "wx_notes": [],
   "wake": "5:30 AM",
   "ride_start": "6:20 AM",
-  "generated_at": "2026-12-26T11:12:05.455642+00:00",
+  "generated_at": "2026-12-27T11:20:04.736983+00:00",
   "model": "rules-v1"
 }

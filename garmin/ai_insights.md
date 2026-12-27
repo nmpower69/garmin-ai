@@ -1,6 +1,8 @@
-# AI Cycling Insights — 2026-12-26  (via openrouter/free)
+# AI Cycling Insights — showing last successful set
 
-_Model: `openrouter/free` via OpenRouter — auto-generated after daily Garmin sync._
+_AI generation failed 2026-12-27T11:20:04.510185: All models failed. Last: prime-intellect/intellect-4:free: 429 {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"PrimeIntellect","is_byok":false,"provider_error_code":"rate_limited","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry shortly, add your own provider key to use your own limits (https://openrouter_
+
+The insights below are from the previous successful run. Garmin data in `garmin/data.json` is still fresh.
 
 ### Easy rides often exceed the low‑intensity ceiling
 Your rides on 12‑08 (avg HR 127, max 154) and 12‑10 (avg HR 138, max 162) spent most of the time in Z2‑Z4, even though a true easy ride should stay below 140 bpm. Consider adding a dedicated 45‑minute ride at ≤130 bpm to rebuild a solid aerobic base and keep the effort joyful.

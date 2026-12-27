@@ -1,12 +1,12 @@
-# Tomorrow's briefing — 2026-12-27 (Rest day)
+# Tomorrow's briefing — 2026-12-28 (Rest day)
 
 ## Verdict
 - Readiness 50 (<55) on 2026-12-24
 - Only 5h 38m sleep (2026-12-24)
 
-_Last 7d: 2 rides, 110.1 km · avg gap 2.4d · 2d since ride, 99d since hard · today: rest_
+_Last 7d: 2 rides, 110.1 km · avg gap 2.4d · 3d since ride, 99d since hard · today: rest_
 
-_Kolhapur ride hours (5–9 AM): 23.5C, 48% RH, rain 0%, wind 7.2 km/h_
+_Kolhapur ride hours (5–9 AM): 22.7C, 55% RH, rain 0%, wind 5.7 km/h_
 
 ## Rest plan
 - No bike. 20–30 min easy walk (conversational pace, <5k steps extra) OR full couch — your call
@@ -21,10 +21,9 @@ _Kolhapur ride hours (5–9 AM): 23.5C, 48% RH, rain 0%, wind 7.2 km/h_
 - Dinner with protein + carbs — recovery is built overnight
 
 ## Sleep tonight
-- Lights out: **9:30 PM** (usual 11:57 PM) — target **8.0 h**
-- Anchored to your 5:30 AM alarm: 8.0 h ⇒ lights out 9:30 PM
+- Lights out: **10:00 PM** (usual 11:57 PM) — target **7.5 h**
+- Anchored to your 5:30 AM alarm: 7.5 h ⇒ lights out 10:00 PM
 - Your recent usual is 11:57 PM — move 15 min earlier every 2 nights
-- You're running a small sleep debt — tonight matters more than usual
 - Screens off 30 min before bed; cool, dark room
 
-_Generated 2026-12-26T11:12:05.455642+00:00 by rules-v1_
+_Generated 2026-12-27T11:20:04.736983+00:00 by rules-v1_
