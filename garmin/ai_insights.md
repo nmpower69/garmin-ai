@@ -1,6 +1,6 @@
 # AI Cycling Insights — showing last successful set
 
-_AI generation failed 2026-12-28T13:34:03.484359: All models failed. Last: prime-intellect/intellect-4:free: 429 {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"PrimeIntellect","is_byok":false,"provider_error_code":"rate_limited","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry shortly, add your own provider key to use your own limits (https://openrouter_
+_AI generation failed 2026-12-29T12:56:13.351903: All models failed. Last: prime-intellect/intellect-4:free: 429 {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"PrimeIntellect","is_byok":false,"provider_error_code":"rate_limited","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry shortly, add your own provider key to use your own limits (https://openrouter_
 
 The insights below are from the previous successful run. Garmin data in `garmin/data.json` is still fresh.
 
