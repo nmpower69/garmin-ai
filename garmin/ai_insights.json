@@ -1,62 +1,62 @@
 [
   {
-    "title": "Easy rides often exceed the low‑intensity ceiling",
-    "description": "Your rides on 12‑08 (avg HR 127, max 154) and 12‑10 (avg HR 138, max 162) spent most of the time in Z2‑Z4, even though a true easy ride should stay below 140 bpm. Consider adding a dedicated 45‑minute ride at ≤130 bpm to rebuild a solid aerobic base and keep the effort joyful.",
+    "title": "Insight 1: Dec 16 ride max HR 181 bpm breached Z3 ceiling",
+    "description": "Your Dec 16 ride hit a max HR of 181 bpm, 12 beats above your Z3 ceiling (169 bpm), despite an average HR of only 141 bpm. This suggests short, hard surges on an otherwise easy ride — great for fun, but watch that they don't turn every ride into a mini-race.",
     "badge": "warn",
-    "badgeText": "Easy intensity drift"
+    "badgeText": "HR spike"
   },
   {
-    "title": "Long rides carry moderate vertical load",
-    "description": "The 12‑13 ride of 80.05 km with 359 m elevation and a 2 h 32 min duration placed a noticeable climb load on a casual rider; while not extreme, it may be taxing after a rest day. Keep future long rides under 2 h with ≤250 m gain or break them into two easier segments.",
-    "badge": "warn",
-    "badgeText": "Elevations load"
-  },
-  {
-    "title": "Recent ride streak creates recovery risk",
-    "description": "From 12‑08 through 12‑24 you logged seven rides in 17 days, including three consecutive sessions (12‑16, 12‑18, 12‑22). Such high frequency can blunt recovery, especially with sub‑8 h sleep on 12‑20 and 12‑24. Schedule at least one full rest or easy‑spin day after any two hard rides to protect readiness.",
-    "badge": "warn",
-    "badgeText": "High ride density"
-  },
-  {
-    "title": "Sleep and stress undermine readiness",
-    "description": "On 12‑20 you recorded only 3 h 1 m sleep and a readiness score of 1, while stress was 44; similarly 12‑24 had 5 h 38 m sleep and readiness 50 with stress 40. Prioritizing 7‑8 h sleep and lowering stress (e.g., gentle evening rides) will lift readiness and make rides feel more rewarding.",
-    "badge": "warn",
-    "badgeText": "Recovery signals"
-  },
-  {
-    "title": "Heart‑rate zones may not match power zones",
-    "description": "Your FTP is 241 W, corresponding to Z2 133‑181 W, yet several rides (e.g., 12‑18 avg HR 148, max 172) spent time in Z4‑Z5, indicating HR zones might be set too high. Re‑test HR zones using a recent 8‑minute effort to align them with your actual power output.",
-    "badge": "warn",
-    "badgeText": "Zone misalignment"
-  },
-  {
-    "title": "Aim for polarized 80/20 training",
-    "description": "Out of the last seven rides, five were moderate‑to‑hard (avg HR >140) while only one easy spin on 12‑21. Allocating roughly 80 % of weekly mileage to easy rides (<130 bpm) and 20 % to harder efforts will sustain enjoyment and improve aerobic capacity.",
+    "title": "Insight 2: Dec 24 Pune ride carried the highest vertical load recently",
+    "description": "The Dec 24 Pune ride packed 389 m of elevation into 60 km (6.5 m/km), noticeably more than your usual Kolhapur loops (3–5 m/km). It’s a nice change of scenery, but if you’re feeling heavy legs the next day, that extra climbing is likely why.",
     "badge": "ok",
-    "badgeText": "Training balance"
+    "badgeText": "Vert load"
   },
   {
-    "title": "Showcasing maximal reactive power",
-    "description": "Your highest 10‑second power hit 656 W on the 12‑10 ride, well above the Z6 range (289‑362 W) and demonstrating strong sprint capacity. Adding a few short 10‑second efforts each week can keep your reactive power sharp without overtaxing the body.",
-    "badge": "ok",
-    "badgeText": "Power capacity"
-  },
-  {
-    "title": "Boost VO2 max with interval work",
-    "description": "VO2 max has risen from 51.6 on 12‑01 to 52.7 on 12‑22, a modest gain. Incorporating two weekly 5‑minute VO2‑max intervals (e.g., 5 × 3 min at >Z5) can accelerate further improvements while keeping rides fun.",
-    "badge": "ok",
-    "badgeText": "VO2 max boost"
-  },
-  {
-    "title": "FTP may be under‑estimated",
-    "description": "Recent normalized power values reached 187 W on 12‑18 and 181 W on 12‑22, suggesting your FTP of 241 W could be conservative. A simple 20‑minute power test in the next two weeks could reveal a higher FTP and adjust your training zones.",
+    "title": "Insight 3: Five rides in 12 days (Dec 10–22) raised density",
+    "description": "You logged rides on Dec 10, 13, 16, 18, and 22 — five outings in 12 days. That’s a solid block of consistency, but with sleep dropping to 3–5 h on Dec 26–27, the cumulative fatigue may have caught up. Consider a lighter week after such a cluster.",
     "badge": "warn",
-    "badgeText": "FTP plateau"
+    "badgeText": "Density"
   },
   {
-    "title": "Schedule joyful easy rides",
-    "description": "A relaxed 30‑km easy spin on a flat route, such as a Sunday morning ride with friends, can boost mood and adherence. Keep the effort below 120 bpm and enjoy the scenery of Kolhapur’s countryside.",
+    "title": "Insight 4: VO2max climbed from 51.5 to 52.7 since Dec 1",
+    "description": "Your cycling VO2max has risen steadily from 51.5 to 52.7 over the last month, and FTP sits at 241 W. That’s a clear sign your current volume and Z2-focused rides are building fitness without burnout — keep the consistency.",
     "badge": "ok",
-    "badgeText": "Joyful ride"
+    "badgeText": "Progress"
+  },
+  {
+    "title": "Insight 5: HR zones may need a refresh after Dec 29’s low HR",
+    "description": "On Dec 29 you averaged 158 W at only 71 bpm — far below your Z2 floor (140 bpm). That gap could mean fatigue, heat, or that your LTHR (178 bpm) is set a bit high. A quick 20-min threshold test would realign both HR and power zones.",
+    "badge": "warn",
+    "badgeText": "Zone check"
+  },
+  {
+    "title": "Insight 6: Rides are 90%+ Z2 — add a pinch of hard for VO2max",
+    "description": "All recent rides sit comfortably in Z2 (avg HR 138–148, power 140–164 W). That’s perfect for endurance, but VO2max gains love a little Z5. Try sprinkling in 3×3 min at ~260 W (108% FTP) once a week — short, fun, and effective.",
+    "badge": "warn",
+    "badgeText": "Polarized"
+  },
+  {
+    "title": "Insight 7: Sleep crash Dec 26–29 tanked readiness to 13",
+    "description": "Three nights of 3–5 h sleep (Dec 26–28) dropped readiness to 13 on Dec 27, with HRV dipping to 63 and RHR rising to 58. Your body is asking for recovery — prioritize 7+ h sleep this week before adding any intensity.",
+    "badge": "bad",
+    "badgeText": "Recovery"
+  },
+  {
+    "title": "Insight 8: No strength sessions logged — add 1–2 weekly for resilience",
+    "description": "Your data shows only cycling and steps. A simple 20-min routine (bodyweight squats, lunges, planks) twice a week will boost pedaling stability, reduce injury risk, and make those long rides feel easier — no gym required.",
+    "badge": "warn",
+    "badgeText": "Strength"
+  },
+  {
+    "title": "Insight 9: VO2max booster — 3×3 min at 260 W with 3 min easy",
+    "description": "With FTP at 241 W and VO2max trending up, a classic 3×3 min interval at 105–110% FTP (250–265 W) once a week will nudge that number higher. Do it on a fresh day, keep the rest easy, and enjoy the speed play.",
+    "badge": "ok",
+    "badgeText": "VO2max"
+  },
+  {
+    "title": "Insight 10: FTP 241 W looks high vs. recent 20-min efforts (169–189 W)",
+    "description": "Your best 20-min powers in the last month range 169–189 W, which typically estimates FTP around 160–180 W (95% of 20-min). The 241 W setting may be from an earlier test — consider a fresh 20-min max effort to reset zones accurately.",
+    "badge": "warn",
+    "badgeText": "FTP"
   }
 ]
