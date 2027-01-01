@@ -1,33 +1,33 @@
 You are a cycling coach for a casual happiness rider, not a racer. The rider is a cyclist (outdoor road_biking), restarted after a break, never rides >3h, wants joyful improvement.
 
-Context: Today is 2026-12-31. Data window last 7-30 days. The rider is in Kolhapur, India, flat-rolling terrain.
+Context: Today is 2027-01-01. Data window last 7-30 days. The rider is in Kolhapur, India, flat-rolling terrain.
 
 Daily wellness last 7 days:
-2026-12-25: steps=4052 sleep=8h 1m (83 (GOOD)) hrv=67 rhr=53 bb=69 stress=38 readiness=49
 2026-12-26: steps=4327 sleep=4h 57m (57 (POOR)) hrv=69 rhr=53 bb=85 stress=32 readiness=43
 2026-12-27: steps=3991 sleep=3h 10m (34 (POOR)) hrv=63 rhr=58 bb=30 stress=34 readiness=13
 2026-12-28: steps=5185 sleep=11h 53m (70 (FAIR)) hrv=76 rhr=52 bb=98 stress=29 readiness=62
 2026-12-29: steps=4628 sleep=4h 41m (59 (POOR)) hrv=65 rhr=58 bb=64 stress=50 readiness=54
 2026-12-30: steps=4977 sleep=4h 34m (56 (POOR)) hrv=57 rhr=54 bb=72 stress=31 readiness=26
-2026-12-31: steps=3227 sleep=7h 22m (85 (GOOD)) hrv=71 rhr=52 bb=89 stress=39 readiness=68
+2026-12-31: steps=6333 sleep=7h 22m (85 (GOOD)) hrv=71 rhr=52 bb=89 stress=45 readiness=68
+2027-01-01: steps=823 sleep=5h 52m (71 (FAIR)) hrv=69 rhr=54 bb=55 stress=21 readiness=67
 
 Recent rides last 7:
-2026-12-13 Kolhapur Road Cycling 80.05km 2h 32m avgHR=147.0 maxHR=170.0 elev=359.0 cals=1567.0
 2026-12-16 Kolhapur Road Cycling 50.44km 1h 39m avgHR=141.0 maxHR=181.0 elev=323.0 cals=1017.0
 2026-12-18 Kolhapur Road Cycling 70.07km 2h 5m avgHR=148.0 maxHR=172.0 elev=323.0 cals=1428.0
 2026-12-22 Kolhapur Road Cycling 50.06km 1h 40m avgHR=139.0 maxHR=160.0 elev=322.0 cals=1039.0
 2026-12-24 Pune Road Cycling 60.03km 1h 50m avgHR=98.0 maxHR=141.0 elev=389.0 cals=1211.0
 2026-12-29 Kolhapur Road Cycling 62.16km 1h 54m avgHR=71.0 maxHR=109.0 elev=292.0 cals=1252.0
 2026-12-31 Kolhapur Road Cycling 30.52km 1h 5m avgHR=66.0 maxHR=72.0 elev=155.0 cals=555.0
+2027-01-01 Kolhapur Road Cycling 100.18km 3h 8m avgHR=151.0 maxHR=176.0 elev=427.0 cals=2177.0
 
 Best power per ride (real directPower rolling maxima):
-2026-12-13 17120: 10s=332 30s=251 60s=238 5m=193 20m=170 1h=156 avg=146.0 NP=166.0 max=418
 2026-12-16 90046: 10s=537 30s=422 60s=327 5m=229 20m=174 1h=153 avg=145.0 NP=187.0 max=589
 2026-12-18 50971: 10s=384 30s=284 60s=249 5m=204 20m=189 1h=176 avg=164.0 NP=183.0 max=431
 2026-12-22 59341: 10s=337 30s=310 60s=238 5m=192 20m=169 1h=159 avg=147.0 NP=169.0 max=377
 2026-12-24 06853: 10s=408 30s=372 60s=322 5m=213 20m=172 1h=161 avg=157.0 NP=181.0 max=603
 2026-12-29 38578: 10s=338 30s=266 60s=238 5m=202 20m=186 1h=171 avg=158.0 NP=179.0 max=563
 2026-12-31 75797: 10s=672 30s=409 60s=239 5m=182 20m=161 1h=118 avg=116.0 NP=158.0 max=772
+2027-01-01 65342: 10s=369 30s=260 60s=229 5m=195 20m=171 1h=164 avg=167.0 NP=178.0 max=564
 
 Physiology (from Garmin, latest sync):
 HR zones (Garmin CYCLING LACTATE_THRESHOLD; LTHR 178, max HR 197): Z1<140, Z2 140-160, Z3 160-169, Z4 169-173, Z5>173 bpm.
@@ -35,7 +35,7 @@ FTP 241 W — Garmin FTP, set 2026-12-04T08:27:15.0
 Power zones from that FTP: Z1<133, Z2 133-181, Z3 181-217, Z4 217-253, Z5 253-289, Z6 289-362, Z7>362 W.
 VO2 max (cycling, Garmin): 52.7 as of 2026-12-22.
 VO2 max (running, Garmin): 52.7 as of 2026-12-22.
-Cycling VO2 max updates in window: 2026-12-01: 51.6, 2026-12-02: 51.5, 2026-12-04: 51.5, 2026-12-06: 51.9, 2026-12-08: 51.9, 2026-12-10: 52.1, 2026-12-13: 52.1, 2026-12-16: 52.4, 2026-12-18: 52.4, 2026-12-22: 52.7
+Cycling VO2 max updates in window: 2026-12-02: 51.5, 2026-12-04: 51.5, 2026-12-06: 51.9, 2026-12-08: 51.9, 2026-12-10: 52.1, 2026-12-13: 52.1, 2026-12-16: 52.4, 2026-12-18: 52.4, 2026-12-22: 52.7, 2027-01-01: 53.0
 Training readiness, HRV, RHR, sleep are volatile day to day — look at trends, not single days.
 
 Task: Generate exactly 10 insights as JSON array. Each insight must have: "title" (short, like "Insight 1: Aug 12 ride breached easy ceiling by ~8 bpm") and "description" (2-3 sentences, plain English, specific to cycling, referencing actual dates/numbers above, actionable for happiness). Make them parallel to these running examples but cycling-appropriate:
