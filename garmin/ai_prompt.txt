@@ -1,15 +1,15 @@
 You are a cycling coach for a casual happiness rider, not a racer. The rider is a cyclist (outdoor road_biking), restarted after a break, never rides >3h, wants joyful improvement.
 
-Context: Today is 2027-01-01. Data window last 7-30 days. The rider is in Kolhapur, India, flat-rolling terrain.
+Context: Today is 2027-01-02. Data window last 7-30 days. The rider is in Kolhapur, India, flat-rolling terrain.
 
 Daily wellness last 7 days:
-2026-12-26: steps=4327 sleep=4h 57m (57 (POOR)) hrv=69 rhr=53 bb=85 stress=32 readiness=43
 2026-12-27: steps=3991 sleep=3h 10m (34 (POOR)) hrv=63 rhr=58 bb=30 stress=34 readiness=13
 2026-12-28: steps=5185 sleep=11h 53m (70 (FAIR)) hrv=76 rhr=52 bb=98 stress=29 readiness=62
 2026-12-29: steps=4628 sleep=4h 41m (59 (POOR)) hrv=65 rhr=58 bb=64 stress=50 readiness=54
 2026-12-30: steps=4977 sleep=4h 34m (56 (POOR)) hrv=57 rhr=54 bb=72 stress=31 readiness=26
 2026-12-31: steps=6333 sleep=7h 22m (85 (GOOD)) hrv=71 rhr=52 bb=89 stress=45 readiness=68
-2027-01-01: steps=823 sleep=5h 52m (71 (FAIR)) hrv=69 rhr=54 bb=55 stress=21 readiness=67
+2027-01-01: steps=3810 sleep=5h 52m (71 (FAIR)) hrv=69 rhr=54 bb=55 stress=40 readiness=67
+2027-01-02: steps=None sleep=N/A (N/A) hrv=N/A rhr=N/A bb=N/A stress=N/A readiness=N/A
 
 Recent rides last 7:
 2026-12-16 Kolhapur Road Cycling 50.44km 1h 39m avgHR=141.0 maxHR=181.0 elev=323.0 cals=1017.0
